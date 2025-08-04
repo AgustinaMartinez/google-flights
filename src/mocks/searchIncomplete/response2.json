@@ -1,0 +1,1445 @@
+{
+  "status": true,
+  "timestamp": 1753657291623,
+  "data": {
+    "context": {
+      "status": "incomplete",
+      "sessionId": "KLUv_WA0ADUHAPaQNCOwpw3Y4kiSXNChmuhW9s6ODJLSba7cmSJtFUgrjSAUt7uNsCoAKwAqAJ8ga69W6s9YdNKfwdL4Pqt-MsVn6u1dFzbWb_FpdBXZfP6gBFI4CrNAAdK5e3ovlMlhu4q8knrMG3TNioAedHAWZpEi2IdkEoE0q3p-gmvJ1dQlfw3JLaZTTfflSzkBhikNfGlfktzLoj6cryudlU2GCmG3OJN6kAGtA2Dc0ngJxFJQBK2dNX6zNZat_4s1wo7a-552OUaj4TA4_c9lc7i-UVe6p3Mq1gUA-BEc61APBH2udlngTaEB",
+      "totalResults": 4
+    },
+    "itineraries": [
+      {
+        "id": "10678-2507280820--32385-1-14074-2507282030|14074-2507311033--32385-2-10678-2508010520",
+        "price": {
+          "raw": 1302.61,
+          "formatted": "$1,303",
+          "pricingOptionId": "7mSe_VTuVEkP"
+        },
+        "legs": [
+          {
+            "id": "10678-2507280820--32385-1-14074-2507282030",
+            "origin": {
+              "id": "COR",
+              "entityId": "95673464",
+              "name": "Cordoba",
+              "displayCode": "COR",
+              "city": "Cordoba",
+              "country": "Argentina",
+              "isHighlighted": false
+            },
+            "destination": {
+              "id": "MIA",
+              "entityId": "95673821",
+              "name": "Miami International",
+              "displayCode": "MIA",
+              "city": "Miami",
+              "country": "United States",
+              "isHighlighted": false
+            },
+            "durationInMinutes": 790,
+            "stopCount": 1,
+            "isSmallestStops": false,
+            "departure": "2025-07-28T08:20:00",
+            "arrival": "2025-07-28T20:30:00",
+            "timeDeltaInDays": 0,
+            "carriers": {
+              "marketing": [
+                {
+                  "id": -32385,
+                  "alternateId": "DL",
+                  "logoUrl": "https://logos.skyscnr.com/images/airlines/favicon/DL.png",
+                  "name": "Delta"
+                }
+              ],
+              "operating": [
+                {
+                  "id": -31292,
+                  "alternateId": "LP",
+                  "logoUrl": "https://logos.skyscnr.com/images/airlines/favicon/LP.png",
+                  "name": "LATAM Airlines Peru"
+                }
+              ],
+              "operationType": "not_operated"
+            },
+            "segments": [
+              {
+                "id": "10678-13571-2507280820-2507281015--32385",
+                "origin": {
+                  "flightPlaceId": "COR",
+                  "displayCode": "COR",
+                  "parent": {
+                    "flightPlaceId": "CORA",
+                    "displayCode": "COR",
+                    "name": "Cordoba",
+                    "type": "City"
+                  },
+                  "name": "Cordoba",
+                  "type": "Airport",
+                  "country": "Argentina"
+                },
+                "destination": {
+                  "flightPlaceId": "LIM",
+                  "displayCode": "LIM",
+                  "parent": {
+                    "flightPlaceId": "LIMA",
+                    "displayCode": "LIM",
+                    "name": "Lima",
+                    "type": "City"
+                  },
+                  "name": "Lima",
+                  "type": "Airport",
+                  "country": "Peru"
+                },
+                "departure": "2025-07-28T08:20:00",
+                "arrival": "2025-07-28T10:15:00",
+                "durationInMinutes": 235,
+                "flightNumber": "6084",
+                "marketingCarrier": {
+                  "id": -32385,
+                  "name": "Delta",
+                  "alternateId": "DL",
+                  "allianceId": -31998,
+                  "displayCode": "DL"
+                },
+                "operatingCarrier": {
+                  "id": -31292,
+                  "name": "LATAM Airlines Peru",
+                  "alternateId": "LP",
+                  "allianceId": 0,
+                  "displayCode": "LP"
+                },
+                "transportMode": "TRANSPORT_MODE_FLIGHT"
+              },
+              {
+                "id": "13571-14074-2507281330-2507282030--32385",
+                "origin": {
+                  "flightPlaceId": "LIM",
+                  "displayCode": "LIM",
+                  "parent": {
+                    "flightPlaceId": "LIMA",
+                    "displayCode": "LIM",
+                    "name": "Lima",
+                    "type": "City"
+                  },
+                  "name": "Lima",
+                  "type": "Airport",
+                  "country": "Peru"
+                },
+                "destination": {
+                  "flightPlaceId": "MIA",
+                  "displayCode": "MIA",
+                  "parent": {
+                    "flightPlaceId": "MIAA",
+                    "displayCode": "MIA",
+                    "name": "Miami",
+                    "type": "City"
+                  },
+                  "name": "Miami International",
+                  "type": "Airport",
+                  "country": "United States"
+                },
+                "departure": "2025-07-28T13:30:00",
+                "arrival": "2025-07-28T20:30:00",
+                "durationInMinutes": 360,
+                "flightNumber": "6076",
+                "marketingCarrier": {
+                  "id": -32385,
+                  "name": "Delta",
+                  "alternateId": "DL",
+                  "allianceId": -31998,
+                  "displayCode": "DL"
+                },
+                "operatingCarrier": {
+                  "id": -31292,
+                  "name": "LATAM Airlines Peru",
+                  "alternateId": "LP",
+                  "allianceId": 0,
+                  "displayCode": "LP"
+                },
+                "transportMode": "TRANSPORT_MODE_FLIGHT"
+              }
+            ]
+          },
+          {
+            "id": "14074-2507311033--32385-2-10678-2508010520",
+            "origin": {
+              "id": "MIA",
+              "entityId": "95673821",
+              "name": "Miami International",
+              "displayCode": "MIA",
+              "city": "Miami",
+              "country": "United States",
+              "isHighlighted": false
+            },
+            "destination": {
+              "id": "COR",
+              "entityId": "95673464",
+              "name": "Cordoba",
+              "displayCode": "COR",
+              "city": "Cordoba",
+              "country": "Argentina",
+              "isHighlighted": false
+            },
+            "durationInMinutes": 1067,
+            "stopCount": 2,
+            "isSmallestStops": false,
+            "departure": "2025-07-31T10:33:00",
+            "arrival": "2025-08-01T05:20:00",
+            "timeDeltaInDays": 1,
+            "carriers": {
+              "marketing": [
+                {
+                  "id": -32385,
+                  "alternateId": "DL",
+                  "logoUrl": "https://logos.skyscnr.com/images/airlines/favicon/DL.png",
+                  "name": "Delta"
+                }
+              ],
+              "operating": [
+                {
+                  "id": -31292,
+                  "alternateId": "LP",
+                  "logoUrl": "https://logos.skyscnr.com/images/airlines/favicon/LP.png",
+                  "name": "LATAM Airlines Peru"
+                }
+              ],
+              "operationType": "partially_operated"
+            },
+            "segments": [
+              {
+                "id": "14074-9596-2507311033-2507311237--32385",
+                "origin": {
+                  "flightPlaceId": "MIA",
+                  "displayCode": "MIA",
+                  "parent": {
+                    "flightPlaceId": "MIAA",
+                    "displayCode": "MIA",
+                    "name": "Miami",
+                    "type": "City"
+                  },
+                  "name": "Miami International",
+                  "type": "Airport",
+                  "country": "United States"
+                },
+                "destination": {
+                  "flightPlaceId": "ATL",
+                  "displayCode": "ATL",
+                  "parent": {
+                    "flightPlaceId": "ATLA",
+                    "displayCode": "ATL",
+                    "name": "Atlanta",
+                    "type": "City"
+                  },
+                  "name": "Atlanta Hartsfield-Jackson",
+                  "type": "Airport",
+                  "country": "United States"
+                },
+                "departure": "2025-07-31T10:33:00",
+                "arrival": "2025-07-31T12:37:00",
+                "durationInMinutes": 124,
+                "flightNumber": "2836",
+                "marketingCarrier": {
+                  "id": -32385,
+                  "name": "Delta",
+                  "alternateId": "DL",
+                  "allianceId": -31998,
+                  "displayCode": "DL"
+                },
+                "operatingCarrier": {
+                  "id": -32385,
+                  "name": "Delta",
+                  "alternateId": "DL",
+                  "allianceId": -31998,
+                  "displayCode": "DL"
+                },
+                "transportMode": "TRANSPORT_MODE_FLIGHT"
+              },
+              {
+                "id": "9596-13571-2507311540-2507312110--32385",
+                "origin": {
+                  "flightPlaceId": "ATL",
+                  "displayCode": "ATL",
+                  "parent": {
+                    "flightPlaceId": "ATLA",
+                    "displayCode": "ATL",
+                    "name": "Atlanta",
+                    "type": "City"
+                  },
+                  "name": "Atlanta Hartsfield-Jackson",
+                  "type": "Airport",
+                  "country": "United States"
+                },
+                "destination": {
+                  "flightPlaceId": "LIM",
+                  "displayCode": "LIM",
+                  "parent": {
+                    "flightPlaceId": "LIMA",
+                    "displayCode": "LIM",
+                    "name": "Lima",
+                    "type": "City"
+                  },
+                  "name": "Lima",
+                  "type": "Airport",
+                  "country": "Peru"
+                },
+                "departure": "2025-07-31T15:40:00",
+                "arrival": "2025-07-31T21:10:00",
+                "durationInMinutes": 390,
+                "flightNumber": "151",
+                "marketingCarrier": {
+                  "id": -32385,
+                  "name": "Delta",
+                  "alternateId": "DL",
+                  "allianceId": -31998,
+                  "displayCode": "DL"
+                },
+                "operatingCarrier": {
+                  "id": -32385,
+                  "name": "Delta",
+                  "alternateId": "DL",
+                  "allianceId": -31998,
+                  "displayCode": "DL"
+                },
+                "transportMode": "TRANSPORT_MODE_FLIGHT"
+              },
+              {
+                "id": "13571-10678-2507312340-2508010520--32385",
+                "origin": {
+                  "flightPlaceId": "LIM",
+                  "displayCode": "LIM",
+                  "parent": {
+                    "flightPlaceId": "LIMA",
+                    "displayCode": "LIM",
+                    "name": "Lima",
+                    "type": "City"
+                  },
+                  "name": "Lima",
+                  "type": "Airport",
+                  "country": "Peru"
+                },
+                "destination": {
+                  "flightPlaceId": "COR",
+                  "displayCode": "COR",
+                  "parent": {
+                    "flightPlaceId": "CORA",
+                    "displayCode": "COR",
+                    "name": "Cordoba",
+                    "type": "City"
+                  },
+                  "name": "Cordoba",
+                  "type": "Airport",
+                  "country": "Argentina"
+                },
+                "departure": "2025-07-31T23:40:00",
+                "arrival": "2025-08-01T05:20:00",
+                "durationInMinutes": 220,
+                "flightNumber": "7413",
+                "marketingCarrier": {
+                  "id": -32385,
+                  "name": "Delta",
+                  "alternateId": "DL",
+                  "allianceId": -31998,
+                  "displayCode": "DL"
+                },
+                "operatingCarrier": {
+                  "id": -31292,
+                  "name": "LATAM Airlines Peru",
+                  "alternateId": "LP",
+                  "allianceId": 0,
+                  "displayCode": "LP"
+                },
+                "transportMode": "TRANSPORT_MODE_FLIGHT"
+              }
+            ]
+          }
+        ],
+        "isSelfTransfer": false,
+        "isProtectedSelfTransfer": false,
+        "farePolicy": {
+          "isChangeAllowed": false,
+          "isPartiallyChangeable": false,
+          "isCancellationAllowed": false,
+          "isPartiallyRefundable": false
+        },
+        "fareAttributes": {},
+        "tags": [
+          "cheapest",
+          "third_shortest"
+        ],
+        "isMashUp": false,
+        "hasFlexibleOptions": false,
+        "score": 0.999
+      },
+      {
+        "id": "10678-2507280820--32385-1-14074-2507282030|14074-2507311200--32385-2-10678-2508010520",
+        "price": {
+          "raw": 1561.51,
+          "formatted": "$1,562",
+          "pricingOptionId": "nY7lFoxxbk-v"
+        },
+        "legs": [
+          {
+            "id": "10678-2507280820--32385-1-14074-2507282030",
+            "origin": {
+              "id": "COR",
+              "entityId": "95673464",
+              "name": "Cordoba",
+              "displayCode": "COR",
+              "city": "Cordoba",
+              "country": "Argentina",
+              "isHighlighted": false
+            },
+            "destination": {
+              "id": "MIA",
+              "entityId": "95673821",
+              "name": "Miami International",
+              "displayCode": "MIA",
+              "city": "Miami",
+              "country": "United States",
+              "isHighlighted": false
+            },
+            "durationInMinutes": 790,
+            "stopCount": 1,
+            "isSmallestStops": false,
+            "departure": "2025-07-28T08:20:00",
+            "arrival": "2025-07-28T20:30:00",
+            "timeDeltaInDays": 0,
+            "carriers": {
+              "marketing": [
+                {
+                  "id": -32385,
+                  "alternateId": "DL",
+                  "logoUrl": "https://logos.skyscnr.com/images/airlines/favicon/DL.png",
+                  "name": "Delta"
+                }
+              ],
+              "operating": [
+                {
+                  "id": -31292,
+                  "alternateId": "LP",
+                  "logoUrl": "https://logos.skyscnr.com/images/airlines/favicon/LP.png",
+                  "name": "LATAM Airlines Peru"
+                }
+              ],
+              "operationType": "not_operated"
+            },
+            "segments": [
+              {
+                "id": "10678-13571-2507280820-2507281015--32385",
+                "origin": {
+                  "flightPlaceId": "COR",
+                  "displayCode": "COR",
+                  "parent": {
+                    "flightPlaceId": "CORA",
+                    "displayCode": "COR",
+                    "name": "Cordoba",
+                    "type": "City"
+                  },
+                  "name": "Cordoba",
+                  "type": "Airport",
+                  "country": "Argentina"
+                },
+                "destination": {
+                  "flightPlaceId": "LIM",
+                  "displayCode": "LIM",
+                  "parent": {
+                    "flightPlaceId": "LIMA",
+                    "displayCode": "LIM",
+                    "name": "Lima",
+                    "type": "City"
+                  },
+                  "name": "Lima",
+                  "type": "Airport",
+                  "country": "Peru"
+                },
+                "departure": "2025-07-28T08:20:00",
+                "arrival": "2025-07-28T10:15:00",
+                "durationInMinutes": 235,
+                "flightNumber": "6084",
+                "marketingCarrier": {
+                  "id": -32385,
+                  "name": "Delta",
+                  "alternateId": "DL",
+                  "allianceId": -31998,
+                  "displayCode": "DL"
+                },
+                "operatingCarrier": {
+                  "id": -31292,
+                  "name": "LATAM Airlines Peru",
+                  "alternateId": "LP",
+                  "allianceId": 0,
+                  "displayCode": "LP"
+                },
+                "transportMode": "TRANSPORT_MODE_FLIGHT"
+              },
+              {
+                "id": "13571-14074-2507281330-2507282030--32385",
+                "origin": {
+                  "flightPlaceId": "LIM",
+                  "displayCode": "LIM",
+                  "parent": {
+                    "flightPlaceId": "LIMA",
+                    "displayCode": "LIM",
+                    "name": "Lima",
+                    "type": "City"
+                  },
+                  "name": "Lima",
+                  "type": "Airport",
+                  "country": "Peru"
+                },
+                "destination": {
+                  "flightPlaceId": "MIA",
+                  "displayCode": "MIA",
+                  "parent": {
+                    "flightPlaceId": "MIAA",
+                    "displayCode": "MIA",
+                    "name": "Miami",
+                    "type": "City"
+                  },
+                  "name": "Miami International",
+                  "type": "Airport",
+                  "country": "United States"
+                },
+                "departure": "2025-07-28T13:30:00",
+                "arrival": "2025-07-28T20:30:00",
+                "durationInMinutes": 360,
+                "flightNumber": "6076",
+                "marketingCarrier": {
+                  "id": -32385,
+                  "name": "Delta",
+                  "alternateId": "DL",
+                  "allianceId": -31998,
+                  "displayCode": "DL"
+                },
+                "operatingCarrier": {
+                  "id": -31292,
+                  "name": "LATAM Airlines Peru",
+                  "alternateId": "LP",
+                  "allianceId": 0,
+                  "displayCode": "LP"
+                },
+                "transportMode": "TRANSPORT_MODE_FLIGHT"
+              }
+            ]
+          },
+          {
+            "id": "14074-2507311200--32385-2-10678-2508010520",
+            "origin": {
+              "id": "MIA",
+              "entityId": "95673821",
+              "name": "Miami International",
+              "displayCode": "MIA",
+              "city": "Miami",
+              "country": "United States",
+              "isHighlighted": false
+            },
+            "destination": {
+              "id": "COR",
+              "entityId": "95673464",
+              "name": "Cordoba",
+              "displayCode": "COR",
+              "city": "Cordoba",
+              "country": "Argentina",
+              "isHighlighted": false
+            },
+            "durationInMinutes": 980,
+            "stopCount": 2,
+            "isSmallestStops": false,
+            "departure": "2025-07-31T12:00:00",
+            "arrival": "2025-08-01T05:20:00",
+            "timeDeltaInDays": 1,
+            "carriers": {
+              "marketing": [
+                {
+                  "id": -32385,
+                  "alternateId": "DL",
+                  "logoUrl": "https://logos.skyscnr.com/images/airlines/favicon/DL.png",
+                  "name": "Delta"
+                }
+              ],
+              "operating": [
+                {
+                  "id": -31292,
+                  "alternateId": "LP",
+                  "logoUrl": "https://logos.skyscnr.com/images/airlines/favicon/LP.png",
+                  "name": "LATAM Airlines Peru"
+                }
+              ],
+              "operationType": "partially_operated"
+            },
+            "segments": [
+              {
+                "id": "14074-9596-2507311200-2507311404--32385",
+                "origin": {
+                  "flightPlaceId": "MIA",
+                  "displayCode": "MIA",
+                  "parent": {
+                    "flightPlaceId": "MIAA",
+                    "displayCode": "MIA",
+                    "name": "Miami",
+                    "type": "City"
+                  },
+                  "name": "Miami International",
+                  "type": "Airport",
+                  "country": "United States"
+                },
+                "destination": {
+                  "flightPlaceId": "ATL",
+                  "displayCode": "ATL",
+                  "parent": {
+                    "flightPlaceId": "ATLA",
+                    "displayCode": "ATL",
+                    "name": "Atlanta",
+                    "type": "City"
+                  },
+                  "name": "Atlanta Hartsfield-Jackson",
+                  "type": "Airport",
+                  "country": "United States"
+                },
+                "departure": "2025-07-31T12:00:00",
+                "arrival": "2025-07-31T14:04:00",
+                "durationInMinutes": 124,
+                "flightNumber": "1510",
+                "marketingCarrier": {
+                  "id": -32385,
+                  "name": "Delta",
+                  "alternateId": "DL",
+                  "allianceId": -31998,
+                  "displayCode": "DL"
+                },
+                "operatingCarrier": {
+                  "id": -32385,
+                  "name": "Delta",
+                  "alternateId": "DL",
+                  "allianceId": -31998,
+                  "displayCode": "DL"
+                },
+                "transportMode": "TRANSPORT_MODE_FLIGHT"
+              },
+              {
+                "id": "9596-13571-2507311540-2507312110--32385",
+                "origin": {
+                  "flightPlaceId": "ATL",
+                  "displayCode": "ATL",
+                  "parent": {
+                    "flightPlaceId": "ATLA",
+                    "displayCode": "ATL",
+                    "name": "Atlanta",
+                    "type": "City"
+                  },
+                  "name": "Atlanta Hartsfield-Jackson",
+                  "type": "Airport",
+                  "country": "United States"
+                },
+                "destination": {
+                  "flightPlaceId": "LIM",
+                  "displayCode": "LIM",
+                  "parent": {
+                    "flightPlaceId": "LIMA",
+                    "displayCode": "LIM",
+                    "name": "Lima",
+                    "type": "City"
+                  },
+                  "name": "Lima",
+                  "type": "Airport",
+                  "country": "Peru"
+                },
+                "departure": "2025-07-31T15:40:00",
+                "arrival": "2025-07-31T21:10:00",
+                "durationInMinutes": 390,
+                "flightNumber": "151",
+                "marketingCarrier": {
+                  "id": -32385,
+                  "name": "Delta",
+                  "alternateId": "DL",
+                  "allianceId": -31998,
+                  "displayCode": "DL"
+                },
+                "operatingCarrier": {
+                  "id": -32385,
+                  "name": "Delta",
+                  "alternateId": "DL",
+                  "allianceId": -31998,
+                  "displayCode": "DL"
+                },
+                "transportMode": "TRANSPORT_MODE_FLIGHT"
+              },
+              {
+                "id": "13571-10678-2507312340-2508010520--32385",
+                "origin": {
+                  "flightPlaceId": "LIM",
+                  "displayCode": "LIM",
+                  "parent": {
+                    "flightPlaceId": "LIMA",
+                    "displayCode": "LIM",
+                    "name": "Lima",
+                    "type": "City"
+                  },
+                  "name": "Lima",
+                  "type": "Airport",
+                  "country": "Peru"
+                },
+                "destination": {
+                  "flightPlaceId": "COR",
+                  "displayCode": "COR",
+                  "parent": {
+                    "flightPlaceId": "CORA",
+                    "displayCode": "COR",
+                    "name": "Cordoba",
+                    "type": "City"
+                  },
+                  "name": "Cordoba",
+                  "type": "Airport",
+                  "country": "Argentina"
+                },
+                "departure": "2025-07-31T23:40:00",
+                "arrival": "2025-08-01T05:20:00",
+                "durationInMinutes": 220,
+                "flightNumber": "7413",
+                "marketingCarrier": {
+                  "id": -32385,
+                  "name": "Delta",
+                  "alternateId": "DL",
+                  "allianceId": -31998,
+                  "displayCode": "DL"
+                },
+                "operatingCarrier": {
+                  "id": -31292,
+                  "name": "LATAM Airlines Peru",
+                  "alternateId": "LP",
+                  "allianceId": 0,
+                  "displayCode": "LP"
+                },
+                "transportMode": "TRANSPORT_MODE_FLIGHT"
+              }
+            ]
+          }
+        ],
+        "isSelfTransfer": false,
+        "isProtectedSelfTransfer": false,
+        "farePolicy": {
+          "isChangeAllowed": false,
+          "isPartiallyChangeable": false,
+          "isCancellationAllowed": false,
+          "isPartiallyRefundable": false
+        },
+        "fareAttributes": {},
+        "tags": [
+          "second_cheapest",
+          "second_shortest"
+        ],
+        "isMashUp": false,
+        "hasFlexibleOptions": false,
+        "score": 0.726832
+      },
+      {
+        "id": "10678-2507280820--32385-1-14074-2507282030|14074-2507311720--32385-1-10678-2508010520",
+        "price": {
+          "raw": 2171.41,
+          "formatted": "$2,172",
+          "pricingOptionId": "mj83qnuXnwaM"
+        },
+        "legs": [
+          {
+            "id": "10678-2507280820--32385-1-14074-2507282030",
+            "origin": {
+              "id": "COR",
+              "entityId": "95673464",
+              "name": "Cordoba",
+              "displayCode": "COR",
+              "city": "Cordoba",
+              "country": "Argentina",
+              "isHighlighted": false
+            },
+            "destination": {
+              "id": "MIA",
+              "entityId": "95673821",
+              "name": "Miami International",
+              "displayCode": "MIA",
+              "city": "Miami",
+              "country": "United States",
+              "isHighlighted": false
+            },
+            "durationInMinutes": 790,
+            "stopCount": 1,
+            "isSmallestStops": false,
+            "departure": "2025-07-28T08:20:00",
+            "arrival": "2025-07-28T20:30:00",
+            "timeDeltaInDays": 0,
+            "carriers": {
+              "marketing": [
+                {
+                  "id": -32385,
+                  "alternateId": "DL",
+                  "logoUrl": "https://logos.skyscnr.com/images/airlines/favicon/DL.png",
+                  "name": "Delta"
+                }
+              ],
+              "operating": [
+                {
+                  "id": -31292,
+                  "alternateId": "LP",
+                  "logoUrl": "https://logos.skyscnr.com/images/airlines/favicon/LP.png",
+                  "name": "LATAM Airlines Peru"
+                }
+              ],
+              "operationType": "not_operated"
+            },
+            "segments": [
+              {
+                "id": "10678-13571-2507280820-2507281015--32385",
+                "origin": {
+                  "flightPlaceId": "COR",
+                  "displayCode": "COR",
+                  "parent": {
+                    "flightPlaceId": "CORA",
+                    "displayCode": "COR",
+                    "name": "Cordoba",
+                    "type": "City"
+                  },
+                  "name": "Cordoba",
+                  "type": "Airport",
+                  "country": "Argentina"
+                },
+                "destination": {
+                  "flightPlaceId": "LIM",
+                  "displayCode": "LIM",
+                  "parent": {
+                    "flightPlaceId": "LIMA",
+                    "displayCode": "LIM",
+                    "name": "Lima",
+                    "type": "City"
+                  },
+                  "name": "Lima",
+                  "type": "Airport",
+                  "country": "Peru"
+                },
+                "departure": "2025-07-28T08:20:00",
+                "arrival": "2025-07-28T10:15:00",
+                "durationInMinutes": 235,
+                "flightNumber": "6084",
+                "marketingCarrier": {
+                  "id": -32385,
+                  "name": "Delta",
+                  "alternateId": "DL",
+                  "allianceId": -31998,
+                  "displayCode": "DL"
+                },
+                "operatingCarrier": {
+                  "id": -31292,
+                  "name": "LATAM Airlines Peru",
+                  "alternateId": "LP",
+                  "allianceId": 0,
+                  "displayCode": "LP"
+                },
+                "transportMode": "TRANSPORT_MODE_FLIGHT"
+              },
+              {
+                "id": "13571-14074-2507281330-2507282030--32385",
+                "origin": {
+                  "flightPlaceId": "LIM",
+                  "displayCode": "LIM",
+                  "parent": {
+                    "flightPlaceId": "LIMA",
+                    "displayCode": "LIM",
+                    "name": "Lima",
+                    "type": "City"
+                  },
+                  "name": "Lima",
+                  "type": "Airport",
+                  "country": "Peru"
+                },
+                "destination": {
+                  "flightPlaceId": "MIA",
+                  "displayCode": "MIA",
+                  "parent": {
+                    "flightPlaceId": "MIAA",
+                    "displayCode": "MIA",
+                    "name": "Miami",
+                    "type": "City"
+                  },
+                  "name": "Miami International",
+                  "type": "Airport",
+                  "country": "United States"
+                },
+                "departure": "2025-07-28T13:30:00",
+                "arrival": "2025-07-28T20:30:00",
+                "durationInMinutes": 360,
+                "flightNumber": "6076",
+                "marketingCarrier": {
+                  "id": -32385,
+                  "name": "Delta",
+                  "alternateId": "DL",
+                  "allianceId": -31998,
+                  "displayCode": "DL"
+                },
+                "operatingCarrier": {
+                  "id": -31292,
+                  "name": "LATAM Airlines Peru",
+                  "alternateId": "LP",
+                  "allianceId": 0,
+                  "displayCode": "LP"
+                },
+                "transportMode": "TRANSPORT_MODE_FLIGHT"
+              }
+            ]
+          },
+          {
+            "id": "14074-2507311720--32385-1-10678-2508010520",
+            "origin": {
+              "id": "MIA",
+              "entityId": "95673821",
+              "name": "Miami International",
+              "displayCode": "MIA",
+              "city": "Miami",
+              "country": "United States",
+              "isHighlighted": false
+            },
+            "destination": {
+              "id": "COR",
+              "entityId": "95673464",
+              "name": "Cordoba",
+              "displayCode": "COR",
+              "city": "Cordoba",
+              "country": "Argentina",
+              "isHighlighted": false
+            },
+            "durationInMinutes": 660,
+            "stopCount": 1,
+            "isSmallestStops": false,
+            "departure": "2025-07-31T17:20:00",
+            "arrival": "2025-08-01T05:20:00",
+            "timeDeltaInDays": 1,
+            "carriers": {
+              "marketing": [
+                {
+                  "id": -32385,
+                  "alternateId": "DL",
+                  "logoUrl": "https://logos.skyscnr.com/images/airlines/favicon/DL.png",
+                  "name": "Delta"
+                }
+              ],
+              "operating": [
+                {
+                  "id": -31292,
+                  "alternateId": "LP",
+                  "logoUrl": "https://logos.skyscnr.com/images/airlines/favicon/LP.png",
+                  "name": "LATAM Airlines Peru"
+                }
+              ],
+              "operationType": "not_operated"
+            },
+            "segments": [
+              {
+                "id": "14074-13571-2507311720-2507312200--32385",
+                "origin": {
+                  "flightPlaceId": "MIA",
+                  "displayCode": "MIA",
+                  "parent": {
+                    "flightPlaceId": "MIAA",
+                    "displayCode": "MIA",
+                    "name": "Miami",
+                    "type": "City"
+                  },
+                  "name": "Miami International",
+                  "type": "Airport",
+                  "country": "United States"
+                },
+                "destination": {
+                  "flightPlaceId": "LIM",
+                  "displayCode": "LIM",
+                  "parent": {
+                    "flightPlaceId": "LIMA",
+                    "displayCode": "LIM",
+                    "name": "Lima",
+                    "type": "City"
+                  },
+                  "name": "Lima",
+                  "type": "Airport",
+                  "country": "Peru"
+                },
+                "departure": "2025-07-31T17:20:00",
+                "arrival": "2025-07-31T22:00:00",
+                "durationInMinutes": 340,
+                "flightNumber": "6046",
+                "marketingCarrier": {
+                  "id": -32385,
+                  "name": "Delta",
+                  "alternateId": "DL",
+                  "allianceId": -31998,
+                  "displayCode": "DL"
+                },
+                "operatingCarrier": {
+                  "id": -31292,
+                  "name": "LATAM Airlines Peru",
+                  "alternateId": "LP",
+                  "allianceId": 0,
+                  "displayCode": "LP"
+                },
+                "transportMode": "TRANSPORT_MODE_FLIGHT"
+              },
+              {
+                "id": "13571-10678-2507312340-2508010520--32385",
+                "origin": {
+                  "flightPlaceId": "LIM",
+                  "displayCode": "LIM",
+                  "parent": {
+                    "flightPlaceId": "LIMA",
+                    "displayCode": "LIM",
+                    "name": "Lima",
+                    "type": "City"
+                  },
+                  "name": "Lima",
+                  "type": "Airport",
+                  "country": "Peru"
+                },
+                "destination": {
+                  "flightPlaceId": "COR",
+                  "displayCode": "COR",
+                  "parent": {
+                    "flightPlaceId": "CORA",
+                    "displayCode": "COR",
+                    "name": "Cordoba",
+                    "type": "City"
+                  },
+                  "name": "Cordoba",
+                  "type": "Airport",
+                  "country": "Argentina"
+                },
+                "departure": "2025-07-31T23:40:00",
+                "arrival": "2025-08-01T05:20:00",
+                "durationInMinutes": 220,
+                "flightNumber": "7413",
+                "marketingCarrier": {
+                  "id": -32385,
+                  "name": "Delta",
+                  "alternateId": "DL",
+                  "allianceId": -31998,
+                  "displayCode": "DL"
+                },
+                "operatingCarrier": {
+                  "id": -31292,
+                  "name": "LATAM Airlines Peru",
+                  "alternateId": "LP",
+                  "allianceId": 0,
+                  "displayCode": "LP"
+                },
+                "transportMode": "TRANSPORT_MODE_FLIGHT"
+              }
+            ]
+          }
+        ],
+        "isSelfTransfer": false,
+        "isProtectedSelfTransfer": false,
+        "farePolicy": {
+          "isChangeAllowed": false,
+          "isPartiallyChangeable": false,
+          "isCancellationAllowed": false,
+          "isPartiallyRefundable": false
+        },
+        "fareAttributes": {},
+        "tags": [
+          "shortest"
+        ],
+        "isMashUp": false,
+        "hasFlexibleOptions": false,
+        "score": 0.625529
+      },
+      {
+        "id": "10678-2507280210--32573-1-14074-2507290630|14074-2507312305--32573-1-10678-2508020120",
+        "price": {
+          "raw": 1788.41,
+          "formatted": "$1,789",
+          "pricingOptionId": "DzF3F_2on_F-"
+        },
+        "legs": [
+          {
+            "id": "10678-2507280210--32573-1-14074-2507290630",
+            "origin": {
+              "id": "COR",
+              "entityId": "95673464",
+              "name": "Cordoba",
+              "displayCode": "COR",
+              "city": "Cordoba",
+              "country": "Argentina",
+              "isHighlighted": false
+            },
+            "destination": {
+              "id": "MIA",
+              "entityId": "95673821",
+              "name": "Miami International",
+              "displayCode": "MIA",
+              "city": "Miami",
+              "country": "United States",
+              "isHighlighted": false
+            },
+            "durationInMinutes": 1760,
+            "stopCount": 1,
+            "isSmallestStops": false,
+            "departure": "2025-07-28T02:10:00",
+            "arrival": "2025-07-29T06:30:00",
+            "timeDeltaInDays": 1,
+            "carriers": {
+              "marketing": [
+                {
+                  "id": -32573,
+                  "alternateId": "AA",
+                  "logoUrl": "https://logos.skyscnr.com/images/airlines/favicon/AA.png",
+                  "name": "American Airlines"
+                }
+              ],
+              "operating": [
+                {
+                  "id": -32269,
+                  "alternateId": "G3",
+                  "logoUrl": "https://logos.skyscnr.com/images/airlines/favicon/G3.png",
+                  "name": "GOL Linhas Aéreas"
+                }
+              ],
+              "operationType": "partially_operated"
+            },
+            "segments": [
+              {
+                "id": "10678-11824-2507280210-2507280515--32573",
+                "origin": {
+                  "flightPlaceId": "COR",
+                  "displayCode": "COR",
+                  "parent": {
+                    "flightPlaceId": "CORA",
+                    "displayCode": "COR",
+                    "name": "Cordoba",
+                    "type": "City"
+                  },
+                  "name": "Cordoba",
+                  "type": "Airport",
+                  "country": "Argentina"
+                },
+                "destination": {
+                  "flightPlaceId": "GIG",
+                  "displayCode": "GIG",
+                  "parent": {
+                    "flightPlaceId": "RIOA",
+                    "displayCode": "RIO",
+                    "name": "Rio de Janeiro",
+                    "type": "City"
+                  },
+                  "name": "Rio de Janeiro Internacional",
+                  "type": "Airport",
+                  "country": "Brazil"
+                },
+                "departure": "2025-07-28T02:10:00",
+                "arrival": "2025-07-28T05:15:00",
+                "durationInMinutes": 185,
+                "flightNumber": "7699",
+                "marketingCarrier": {
+                  "id": -32573,
+                  "name": "American Airlines",
+                  "alternateId": "AA",
+                  "allianceId": -32000,
+                  "displayCode": "AA"
+                },
+                "operatingCarrier": {
+                  "id": -32269,
+                  "name": "GOL Linhas Aéreas",
+                  "alternateId": "G3",
+                  "allianceId": 0,
+                  "displayCode": "G3"
+                },
+                "transportMode": "TRANSPORT_MODE_FLIGHT"
+              },
+              {
+                "id": "11824-14074-2507282300-2507290630--32573",
+                "origin": {
+                  "flightPlaceId": "GIG",
+                  "displayCode": "GIG",
+                  "parent": {
+                    "flightPlaceId": "RIOA",
+                    "displayCode": "RIO",
+                    "name": "Rio de Janeiro",
+                    "type": "City"
+                  },
+                  "name": "Rio de Janeiro Internacional",
+                  "type": "Airport",
+                  "country": "Brazil"
+                },
+                "destination": {
+                  "flightPlaceId": "MIA",
+                  "displayCode": "MIA",
+                  "parent": {
+                    "flightPlaceId": "MIAA",
+                    "displayCode": "MIA",
+                    "name": "Miami",
+                    "type": "City"
+                  },
+                  "name": "Miami International",
+                  "type": "Airport",
+                  "country": "United States"
+                },
+                "departure": "2025-07-28T23:00:00",
+                "arrival": "2025-07-29T06:30:00",
+                "durationInMinutes": 510,
+                "flightNumber": "904",
+                "marketingCarrier": {
+                  "id": -32573,
+                  "name": "American Airlines",
+                  "alternateId": "AA",
+                  "allianceId": -32000,
+                  "displayCode": "AA"
+                },
+                "operatingCarrier": {
+                  "id": -32573,
+                  "name": "American Airlines",
+                  "alternateId": "AA",
+                  "allianceId": -32000,
+                  "displayCode": "AA"
+                },
+                "transportMode": "TRANSPORT_MODE_FLIGHT"
+              }
+            ]
+          },
+          {
+            "id": "14074-2507312305--32573-1-10678-2508020120",
+            "origin": {
+              "id": "MIA",
+              "entityId": "95673821",
+              "name": "Miami International",
+              "displayCode": "MIA",
+              "city": "Miami",
+              "country": "United States",
+              "isHighlighted": false
+            },
+            "destination": {
+              "id": "COR",
+              "entityId": "95673464",
+              "name": "Cordoba",
+              "displayCode": "COR",
+              "city": "Cordoba",
+              "country": "Argentina",
+              "isHighlighted": false
+            },
+            "durationInMinutes": 1515,
+            "stopCount": 1,
+            "isSmallestStops": false,
+            "departure": "2025-07-31T23:05:00",
+            "arrival": "2025-08-02T01:20:00",
+            "timeDeltaInDays": 2,
+            "carriers": {
+              "marketing": [
+                {
+                  "id": -32573,
+                  "alternateId": "AA",
+                  "logoUrl": "https://logos.skyscnr.com/images/airlines/favicon/AA.png",
+                  "name": "American Airlines"
+                }
+              ],
+              "operating": [
+                {
+                  "id": -32269,
+                  "alternateId": "G3",
+                  "logoUrl": "https://logos.skyscnr.com/images/airlines/favicon/G3.png",
+                  "name": "GOL Linhas Aéreas"
+                }
+              ],
+              "operationType": "partially_operated"
+            },
+            "segments": [
+              {
+                "id": "14074-11824-2507312305-2508010820--32573",
+                "origin": {
+                  "flightPlaceId": "MIA",
+                  "displayCode": "MIA",
+                  "parent": {
+                    "flightPlaceId": "MIAA",
+                    "displayCode": "MIA",
+                    "name": "Miami",
+                    "type": "City"
+                  },
+                  "name": "Miami International",
+                  "type": "Airport",
+                  "country": "United States"
+                },
+                "destination": {
+                  "flightPlaceId": "GIG",
+                  "displayCode": "GIG",
+                  "parent": {
+                    "flightPlaceId": "RIOA",
+                    "displayCode": "RIO",
+                    "name": "Rio de Janeiro",
+                    "type": "City"
+                  },
+                  "name": "Rio de Janeiro Internacional",
+                  "type": "Airport",
+                  "country": "Brazil"
+                },
+                "departure": "2025-07-31T23:05:00",
+                "arrival": "2025-08-01T08:20:00",
+                "durationInMinutes": 495,
+                "flightNumber": "905",
+                "marketingCarrier": {
+                  "id": -32573,
+                  "name": "American Airlines",
+                  "alternateId": "AA",
+                  "allianceId": -32000,
+                  "displayCode": "AA"
+                },
+                "operatingCarrier": {
+                  "id": -32573,
+                  "name": "American Airlines",
+                  "alternateId": "AA",
+                  "allianceId": -32000,
+                  "displayCode": "AA"
+                },
+                "transportMode": "TRANSPORT_MODE_FLIGHT"
+              },
+              {
+                "id": "11824-10678-2508012130-2508020120--32573",
+                "origin": {
+                  "flightPlaceId": "GIG",
+                  "displayCode": "GIG",
+                  "parent": {
+                    "flightPlaceId": "RIOA",
+                    "displayCode": "RIO",
+                    "name": "Rio de Janeiro",
+                    "type": "City"
+                  },
+                  "name": "Rio de Janeiro Internacional",
+                  "type": "Airport",
+                  "country": "Brazil"
+                },
+                "destination": {
+                  "flightPlaceId": "COR",
+                  "displayCode": "COR",
+                  "parent": {
+                    "flightPlaceId": "CORA",
+                    "displayCode": "COR",
+                    "name": "Cordoba",
+                    "type": "City"
+                  },
+                  "name": "Cordoba",
+                  "type": "Airport",
+                  "country": "Argentina"
+                },
+                "departure": "2025-08-01T21:30:00",
+                "arrival": "2025-08-02T01:20:00",
+                "durationInMinutes": 230,
+                "flightNumber": "7727",
+                "marketingCarrier": {
+                  "id": -32573,
+                  "name": "American Airlines",
+                  "alternateId": "AA",
+                  "allianceId": -32000,
+                  "displayCode": "AA"
+                },
+                "operatingCarrier": {
+                  "id": -32269,
+                  "name": "GOL Linhas Aéreas",
+                  "alternateId": "G3",
+                  "allianceId": 0,
+                  "displayCode": "G3"
+                },
+                "transportMode": "TRANSPORT_MODE_FLIGHT"
+              }
+            ]
+          }
+        ],
+        "isSelfTransfer": false,
+        "isProtectedSelfTransfer": false,
+        "farePolicy": {
+          "isChangeAllowed": false,
+          "isPartiallyChangeable": false,
+          "isCancellationAllowed": false,
+          "isPartiallyRefundable": false
+        },
+        "fareAttributes": {},
+        "tags": [
+          "third_cheapest"
+        ],
+        "isMashUp": false,
+        "hasFlexibleOptions": false,
+        "score": 0.322426
+      }
+    ],
+    "messages": [],
+    "filterStats": {
+      "duration": {
+        "min": 790,
+        "max": 1760,
+        "multiCityMin": 1450,
+        "multiCityMax": 3275
+      },
+      "total": 4,
+      "hasCityOpenJaw": false,
+      "multipleCarriers": {
+        "minPrice": "",
+        "rawMinPrice": null
+      },
+      "airports": [
+        {
+          "city": "Cordoba",
+          "airports": [
+            {
+              "id": "COR",
+              "entityId": "95673464",
+              "name": "Cordoba"
+            }
+          ]
+        },
+        {
+          "city": "Miami",
+          "airports": [
+            {
+              "id": "MIA",
+              "entityId": "95673821",
+              "name": "Miami International"
+            }
+          ]
+        }
+      ],
+      "carriers": [
+        {
+          "id": -32573,
+          "alternateId": "AA",
+          "logoUrl": "https://logos.skyscnr.com/images/airlines/favicon/AA.png",
+          "name": "American Airlines",
+          "minPrice": "$1,789",
+          "allianceId": -32000
+        },
+        {
+          "id": -32385,
+          "alternateId": "DL",
+          "logoUrl": "https://logos.skyscnr.com/images/airlines/favicon/DL.png",
+          "name": "Delta",
+          "minPrice": "$1,303",
+          "allianceId": -31998
+        }
+      ],
+      "stopPrices": {
+        "direct": {
+          "isPresent": false
+        },
+        "one": {
+          "isPresent": true,
+          "formattedPrice": "$1,789",
+          "rawPrice": 1789
+        },
+        "twoOrMore": {
+          "isPresent": true,
+          "formattedPrice": "$1,303",
+          "rawPrice": 1303
+        }
+      },
+      "alliances": [
+        {
+          "id": -32000,
+          "name": "OneWorld"
+        },
+        {
+          "id": -31998,
+          "name": "SkyTeam"
+        }
+      ]
+    },
+    "flightsSessionId": "a9f5d1ad-9d6b-46c3-ab6a-5bd0e9814b3a",
+    "destinationImageUrl": "https://content.skyscnr.com/m/3719e8f4a5daf43d/original/Flights-Placeholder.jpg"
+  }
+}

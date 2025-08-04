@@ -1,0 +1,43 @@
+{
+  "status": true,
+  "timestamp": 1753396350918,
+  "data": {
+    "context": {
+      "status": "incomplete",
+      "sessionId": "KLUv_WAuACUHACbRNCOwqQMMC7gJrEmd4EdKKQWJ5wCdTDLtlNL0wqIqaG8m_Wo7AioAKwArAPkrdibnnkxf1_pzCArznreUcr8KOWNrn-zbGeGmfPBFFZM7KIEUDWBZoEphFi_1wO-F_I_7pl7stsk3QaaseQE5KBtlUcSPSQQiYXpV7for7yfj9gGd6_nJxpjZWq2NYHkQYABg3LlTdik-fbmvrVTLO52rlL0vtfTcQQfETWAJCYRicL90ObmnlSWEceWq6mQtcrYqxzg5o9FwHJr2LLXndWvvuaxXQv8EAJxDPa4Cv1a5JCyh0A==",
+      "totalResults": 0
+    },
+    "messages": [],
+    "filterStats": {
+      "duration": {
+        "min": 0,
+        "max": 0,
+        "multiCityMin": 0,
+        "multiCityMax": 0
+      },
+      "total": 0,
+      "hasCityOpenJaw": false,
+      "multipleCarriers": {
+        "minPrice": "",
+        "rawMinPrice": null
+      },
+      "airports": [],
+      "carriers": [],
+      "stopPrices": {
+        "direct": {
+          "isPresent": false
+        },
+        "one": {
+          "isPresent": false
+        },
+        "twoOrMore": {
+          "isPresent": false
+        }
+      },
+      "alliances": []
+    },
+    "flightsSessionId": "60f7fded-02ef-4263-8bbf-3e128c779d5d",
+    "destinationImageUrl": "https://content.skyscnr.com/m/3719e8f4a5daf43d/original/Flights-Placeholder.jpg",
+    "itineraries": []
+  }
+}

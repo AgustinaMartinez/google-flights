@@ -1,0 +1,181 @@
+{
+  "status": true,
+  "timestamp": 1753395473001,
+  "data": [
+    {
+      "skyId": "COR",
+      "entityId": "95673464",
+      "presentation": {
+        "title": "Cordoba",
+        "suggestionTitle": "Cordoba (COR)",
+        "subtitle": "Argentina"
+      },
+      "navigation": {
+        "entityId": "95673464",
+        "entityType": "AIRPORT",
+        "localizedName": "Cordoba",
+        "relevantFlightParams": {
+          "skyId": "COR",
+          "entityId": "95673464",
+          "flightPlaceType": "AIRPORT",
+          "localizedName": "Cordoba"
+        },
+        "relevantHotelParams": {
+          "entityId": "27539889",
+          "entityType": "CITY",
+          "localizedName": "Cordoba"
+        }
+      }
+    },
+    {
+      "skyId": "ODB",
+      "entityId": "129052119",
+      "presentation": {
+        "title": "Cordoba",
+        "suggestionTitle": "Cordoba (ODB)",
+        "subtitle": "Spain"
+      },
+      "navigation": {
+        "entityId": "129052119",
+        "entityType": "AIRPORT",
+        "localizedName": "Cordoba",
+        "relevantFlightParams": {
+          "skyId": "ODB",
+          "entityId": "129052119",
+          "flightPlaceType": "AIRPORT",
+          "localizedName": "Cordoba"
+        },
+        "relevantHotelParams": {
+          "entityId": "27545193",
+          "entityType": "CITY",
+          "localizedName": "Cordoba"
+        }
+      }
+    },
+    {
+      "skyId": "MDE",
+      "entityId": "95673419",
+      "presentation": {
+        "title": "José María Córdova International",
+        "suggestionTitle": "José María Córdova International (MDE)",
+        "subtitle": "Colombia"
+      },
+      "navigation": {
+        "entityId": "95673419",
+        "entityType": "AIRPORT",
+        "localizedName": "José María Córdova International",
+        "relevantFlightParams": {
+          "skyId": "MDE",
+          "entityId": "95673419",
+          "flightPlaceType": "AIRPORT",
+          "localizedName": "José María Córdova International"
+        },
+        "relevantHotelParams": {
+          "entityId": "27540944",
+          "entityType": "CITY",
+          "localizedName": "Medellin"
+        }
+      }
+    },
+    {
+      "skyId": "MTR",
+      "entityId": "95674376",
+      "presentation": {
+        "title": "Monteria",
+        "suggestionTitle": "Monteria (MTR)",
+        "subtitle": "Colombia"
+      },
+      "navigation": {
+        "entityId": "95674376",
+        "entityType": "AIRPORT",
+        "localizedName": "Monteria",
+        "relevantFlightParams": {
+          "skyId": "MTR",
+          "entityId": "95674376",
+          "flightPlaceType": "AIRPORT",
+          "localizedName": "Monteria"
+        },
+        "relevantHotelParams": {
+          "entityId": "27545026",
+          "entityType": "CITY",
+          "localizedName": "Monteria"
+        }
+      }
+    },
+    {
+      "skyId": "RCU",
+      "entityId": "129053958",
+      "presentation": {
+        "title": "Rio Cuarto",
+        "suggestionTitle": "Rio Cuarto (RCU)",
+        "subtitle": "Argentina"
+      },
+      "navigation": {
+        "entityId": "129053958",
+        "entityType": "AIRPORT",
+        "localizedName": "Rio Cuarto",
+        "relevantFlightParams": {
+          "skyId": "RCU",
+          "entityId": "129053958",
+          "flightPlaceType": "AIRPORT",
+          "localizedName": "Rio Cuarto"
+        },
+        "relevantHotelParams": {
+          "entityId": "27550177",
+          "entityType": "CITY",
+          "localizedName": "Rio Cuarto"
+        }
+      }
+    },
+    {
+      "skyId": "MTB",
+      "entityId": "129054503",
+      "presentation": {
+        "title": "Monte Libano",
+        "suggestionTitle": "Monte Libano (MTB)",
+        "subtitle": "Colombia"
+      },
+      "navigation": {
+        "entityId": "129054503",
+        "entityType": "AIRPORT",
+        "localizedName": "Monte Libano",
+        "relevantFlightParams": {
+          "skyId": "MTB",
+          "entityId": "129054503",
+          "flightPlaceType": "AIRPORT",
+          "localizedName": "Monte Libano"
+        },
+        "relevantHotelParams": {
+          "entityId": "45778269",
+          "entityType": "CITY",
+          "localizedName": "Montelíbano"
+        }
+      }
+    },
+    {
+      "skyId": "CDV",
+      "entityId": "128667294",
+      "presentation": {
+        "title": "Cordova Mudhole Smith",
+        "suggestionTitle": "Cordova Mudhole Smith (CDV)",
+        "subtitle": "United States"
+      },
+      "navigation": {
+        "entityId": "128667294",
+        "entityType": "AIRPORT",
+        "localizedName": "Cordova Mudhole Smith",
+        "relevantFlightParams": {
+          "skyId": "CDV",
+          "entityId": "128667294",
+          "flightPlaceType": "AIRPORT",
+          "localizedName": "Cordova Mudhole Smith"
+        },
+        "relevantHotelParams": {
+          "entityId": "27539743",
+          "entityType": "CITY",
+          "localizedName": "Cordova"
+        }
+      }
+    }
+  ]
+}

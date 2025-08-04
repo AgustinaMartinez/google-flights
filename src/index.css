@@ -1,0 +1,22 @@
+@font-face {
+  font-family: 'Product Sans';
+  src: url('/fonts/Product_Sans_Regular.ttf') format('truetype');
+  font-weight: normal;
+  font-style: normal;
+}
+
+:root {
+  margin: 0;
+  min-height: 100vh;
+  text-align: center;
+  font-family: Product Sans, sans-serif, 'Roboto', system-ui, Avenir, Helvetica, Arial, sans-serif;
+  font-synthesis: none;
+  text-rendering: optimizeLegibility;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+body {
+  margin: 0;
+  padding: 0;
+}

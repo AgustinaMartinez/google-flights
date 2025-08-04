@@ -1,0 +1,1773 @@
+{
+  "status": true,
+  "timestamp": 1753396447360,
+  "data": {
+    "context": {
+      "status": "complete",
+      "sessionId": "KLUv_WA0AC0HACYRNSOwqQMMC7gJrEmd4EdKKYXRqABdklLulJLveFEVtDeTfs0OASsAKwAqALn7dMZtLuETdzkWHYLCvOf5Wo5tgpzxnyWr7YxwNR98cUVVDkogRaMsCxSMs68Hsl7I7HHs14v9q2oVttReFZCDsgEsCSkDfkwiEAnjrO--urqebNsDinU64ye_MTf3FixLYZRTLrHT-NLLfe-5XHU6tTR7n74-5aAD4iawLBQICQTAoAwc87Ss7unUEsLouWl1to-cnZZrrIrRaDgOzbOm_7z-Zyq3tScMBAAE5nEdA96w4QJnSgo=",
+      "totalResults": 910
+    },
+    "itineraries": [
+      {
+        "id": "14074-2507251423--31825-0-13522-2507251730|13522-2507300955--31825-0-14074-2507301312",
+        "price": {
+          "raw": 679.77,
+          "formatted": "$680",
+          "pricingOptionId": "8SyR6_nKF_a3"
+        },
+        "legs": [
+          {
+            "id": "14074-2507251423--31825-0-13522-2507251730",
+            "origin": {
+              "id": "MIA",
+              "entityId": "95673821",
+              "name": "Miami International",
+              "displayCode": "MIA",
+              "city": "Miami",
+              "country": "United States",
+              "isHighlighted": false
+            },
+            "destination": {
+              "id": "LGA",
+              "entityId": "95565057",
+              "name": "New York LaGuardia",
+              "displayCode": "LGA",
+              "city": "New York",
+              "country": "United States",
+              "isHighlighted": false
+            },
+            "durationInMinutes": 187,
+            "stopCount": 0,
+            "isSmallestStops": false,
+            "departure": "2025-07-25T14:23:00",
+            "arrival": "2025-07-25T17:30:00",
+            "timeDeltaInDays": 0,
+            "carriers": {
+              "marketing": [
+                {
+                  "id": -31825,
+                  "alternateId": "NK",
+                  "logoUrl": "https://logos.skyscnr.com/images/airlines/favicon/NK.png",
+                  "name": "Spirit Airlines"
+                }
+              ],
+              "operationType": "fully_operated"
+            },
+            "segments": [
+              {
+                "id": "14074-13522-2507251423-2507251730--31825",
+                "origin": {
+                  "flightPlaceId": "MIA",
+                  "displayCode": "MIA",
+                  "parent": {
+                    "flightPlaceId": "MIAA",
+                    "displayCode": "MIA",
+                    "name": "Miami",
+                    "type": "City"
+                  },
+                  "name": "Miami International",
+                  "type": "Airport",
+                  "country": "United States"
+                },
+                "destination": {
+                  "flightPlaceId": "LGA",
+                  "displayCode": "LGA",
+                  "parent": {
+                    "flightPlaceId": "NYCA",
+                    "displayCode": "NYC",
+                    "name": "New York",
+                    "type": "City"
+                  },
+                  "name": "New York LaGuardia",
+                  "type": "Airport",
+                  "country": "United States"
+                },
+                "departure": "2025-07-25T14:23:00",
+                "arrival": "2025-07-25T17:30:00",
+                "durationInMinutes": 187,
+                "flightNumber": "1178",
+                "marketingCarrier": {
+                  "id": -31825,
+                  "name": "Spirit Airlines",
+                  "alternateId": "NK",
+                  "allianceId": 0,
+                  "displayCode": "NK"
+                },
+                "operatingCarrier": {
+                  "id": -31825,
+                  "name": "Spirit Airlines",
+                  "alternateId": "NK",
+                  "allianceId": 0,
+                  "displayCode": "NK"
+                },
+                "transportMode": "TRANSPORT_MODE_FLIGHT"
+              }
+            ]
+          },
+          {
+            "id": "13522-2507300955--31825-0-14074-2507301312",
+            "origin": {
+              "id": "LGA",
+              "entityId": "95565057",
+              "name": "New York LaGuardia",
+              "displayCode": "LGA",
+              "city": "New York",
+              "country": "United States",
+              "isHighlighted": false
+            },
+            "destination": {
+              "id": "MIA",
+              "entityId": "95673821",
+              "name": "Miami International",
+              "displayCode": "MIA",
+              "city": "Miami",
+              "country": "United States",
+              "isHighlighted": false
+            },
+            "durationInMinutes": 197,
+            "stopCount": 0,
+            "isSmallestStops": false,
+            "departure": "2025-07-30T09:55:00",
+            "arrival": "2025-07-30T13:12:00",
+            "timeDeltaInDays": 0,
+            "carriers": {
+              "marketing": [
+                {
+                  "id": -31825,
+                  "alternateId": "NK",
+                  "logoUrl": "https://logos.skyscnr.com/images/airlines/favicon/NK.png",
+                  "name": "Spirit Airlines"
+                }
+              ],
+              "operationType": "fully_operated"
+            },
+            "segments": [
+              {
+                "id": "13522-14074-2507300955-2507301312--31825",
+                "origin": {
+                  "flightPlaceId": "LGA",
+                  "displayCode": "LGA",
+                  "parent": {
+                    "flightPlaceId": "NYCA",
+                    "displayCode": "NYC",
+                    "name": "New York",
+                    "type": "City"
+                  },
+                  "name": "New York LaGuardia",
+                  "type": "Airport",
+                  "country": "United States"
+                },
+                "destination": {
+                  "flightPlaceId": "MIA",
+                  "displayCode": "MIA",
+                  "parent": {
+                    "flightPlaceId": "MIAA",
+                    "displayCode": "MIA",
+                    "name": "Miami",
+                    "type": "City"
+                  },
+                  "name": "Miami International",
+                  "type": "Airport",
+                  "country": "United States"
+                },
+                "departure": "2025-07-30T09:55:00",
+                "arrival": "2025-07-30T13:12:00",
+                "durationInMinutes": 197,
+                "flightNumber": "1177",
+                "marketingCarrier": {
+                  "id": -31825,
+                  "name": "Spirit Airlines",
+                  "alternateId": "NK",
+                  "allianceId": 0,
+                  "displayCode": "NK"
+                },
+                "operatingCarrier": {
+                  "id": -31825,
+                  "name": "Spirit Airlines",
+                  "alternateId": "NK",
+                  "allianceId": 0,
+                  "displayCode": "NK"
+                },
+                "transportMode": "TRANSPORT_MODE_FLIGHT"
+              }
+            ]
+          }
+        ],
+        "isSelfTransfer": false,
+        "isProtectedSelfTransfer": false,
+        "farePolicy": {
+          "isChangeAllowed": false,
+          "isPartiallyChangeable": false,
+          "isCancellationAllowed": false,
+          "isPartiallyRefundable": false
+        },
+        "eco": {
+          "ecoContenderDelta": 19.861776
+        },
+        "fareAttributes": {},
+        "isMashUp": false,
+        "hasFlexibleOptions": false,
+        "score": 0.999
+      },
+      {
+        "id": "14074-2507250705--32573-0-13522-2507250959|11442-2507301830--32573-0-14074-2507302140",
+        "price": {
+          "raw": 867.92,
+          "formatted": "$868",
+          "pricingOptionId": "RWcTcWHUIHJ9"
+        },
+        "legs": [
+          {
+            "id": "14074-2507250705--32573-0-13522-2507250959",
+            "origin": {
+              "id": "MIA",
+              "entityId": "95673821",
+              "name": "Miami International",
+              "displayCode": "MIA",
+              "city": "Miami",
+              "country": "United States",
+              "isHighlighted": false
+            },
+            "destination": {
+              "id": "LGA",
+              "entityId": "95565057",
+              "name": "New York LaGuardia",
+              "displayCode": "LGA",
+              "city": "New York",
+              "country": "United States",
+              "isHighlighted": true
+            },
+            "durationInMinutes": 174,
+            "stopCount": 0,
+            "isSmallestStops": false,
+            "departure": "2025-07-25T07:05:00",
+            "arrival": "2025-07-25T09:59:00",
+            "timeDeltaInDays": 0,
+            "carriers": {
+              "marketing": [
+                {
+                  "id": -32573,
+                  "alternateId": "AA",
+                  "logoUrl": "https://logos.skyscnr.com/images/airlines/favicon/AA.png",
+                  "name": "American Airlines"
+                }
+              ],
+              "operationType": "fully_operated"
+            },
+            "segments": [
+              {
+                "id": "14074-13522-2507250705-2507250959--32573",
+                "origin": {
+                  "flightPlaceId": "MIA",
+                  "displayCode": "MIA",
+                  "parent": {
+                    "flightPlaceId": "MIAA",
+                    "displayCode": "MIA",
+                    "name": "Miami",
+                    "type": "City"
+                  },
+                  "name": "Miami International",
+                  "type": "Airport",
+                  "country": "United States"
+                },
+                "destination": {
+                  "flightPlaceId": "LGA",
+                  "displayCode": "LGA",
+                  "parent": {
+                    "flightPlaceId": "NYCA",
+                    "displayCode": "NYC",
+                    "name": "New York",
+                    "type": "City"
+                  },
+                  "name": "New York LaGuardia",
+                  "type": "Airport",
+                  "country": "United States"
+                },
+                "departure": "2025-07-25T07:05:00",
+                "arrival": "2025-07-25T09:59:00",
+                "durationInMinutes": 174,
+                "flightNumber": "3205",
+                "marketingCarrier": {
+                  "id": -32573,
+                  "name": "American Airlines",
+                  "alternateId": "AA",
+                  "allianceId": -32000,
+                  "displayCode": "AA"
+                },
+                "operatingCarrier": {
+                  "id": -32573,
+                  "name": "American Airlines",
+                  "alternateId": "AA",
+                  "allianceId": -32000,
+                  "displayCode": "AA"
+                },
+                "transportMode": "TRANSPORT_MODE_FLIGHT"
+              }
+            ]
+          },
+          {
+            "id": "11442-2507301830--32573-0-14074-2507302140",
+            "origin": {
+              "id": "EWR",
+              "entityId": "95565059",
+              "name": "New York Newark",
+              "displayCode": "EWR",
+              "city": "New York",
+              "country": "United States",
+              "isHighlighted": true
+            },
+            "destination": {
+              "id": "MIA",
+              "entityId": "95673821",
+              "name": "Miami International",
+              "displayCode": "MIA",
+              "city": "Miami",
+              "country": "United States",
+              "isHighlighted": false
+            },
+            "durationInMinutes": 190,
+            "stopCount": 0,
+            "isSmallestStops": false,
+            "departure": "2025-07-30T18:30:00",
+            "arrival": "2025-07-30T21:40:00",
+            "timeDeltaInDays": 0,
+            "carriers": {
+              "marketing": [
+                {
+                  "id": -32573,
+                  "alternateId": "AA",
+                  "logoUrl": "https://logos.skyscnr.com/images/airlines/favicon/AA.png",
+                  "name": "American Airlines"
+                }
+              ],
+              "operationType": "fully_operated"
+            },
+            "segments": [
+              {
+                "id": "11442-14074-2507301830-2507302140--32573",
+                "origin": {
+                  "flightPlaceId": "EWR",
+                  "displayCode": "EWR",
+                  "parent": {
+                    "flightPlaceId": "NYCA",
+                    "displayCode": "NYC",
+                    "name": "New York",
+                    "type": "City"
+                  },
+                  "name": "New York Newark",
+                  "type": "Airport",
+                  "country": "United States"
+                },
+                "destination": {
+                  "flightPlaceId": "MIA",
+                  "displayCode": "MIA",
+                  "parent": {
+                    "flightPlaceId": "MIAA",
+                    "displayCode": "MIA",
+                    "name": "Miami",
+                    "type": "City"
+                  },
+                  "name": "Miami International",
+                  "type": "Airport",
+                  "country": "United States"
+                },
+                "departure": "2025-07-30T18:30:00",
+                "arrival": "2025-07-30T21:40:00",
+                "durationInMinutes": 190,
+                "flightNumber": "2933",
+                "marketingCarrier": {
+                  "id": -32573,
+                  "name": "American Airlines",
+                  "alternateId": "AA",
+                  "allianceId": -32000,
+                  "displayCode": "AA"
+                },
+                "operatingCarrier": {
+                  "id": -32573,
+                  "name": "American Airlines",
+                  "alternateId": "AA",
+                  "allianceId": -32000,
+                  "displayCode": "AA"
+                },
+                "transportMode": "TRANSPORT_MODE_FLIGHT"
+              }
+            ]
+          }
+        ],
+        "isSelfTransfer": false,
+        "isProtectedSelfTransfer": false,
+        "farePolicy": {
+          "isChangeAllowed": false,
+          "isPartiallyChangeable": false,
+          "isCancellationAllowed": false,
+          "isPartiallyRefundable": false
+        },
+        "eco": {
+          "ecoContenderDelta": 18.248606
+        },
+        "fareAttributes": {},
+        "isMashUp": false,
+        "hasFlexibleOptions": false,
+        "score": 0.971537
+      },
+      {
+        "id": "14074-2507251204--32573-0-13522-2507251505|11442-2507301236--32573-0-14074-2507301546",
+        "price": {
+          "raw": 867.92,
+          "formatted": "$868",
+          "pricingOptionId": "A4M80ABgvb5O"
+        },
+        "legs": [
+          {
+            "id": "14074-2507251204--32573-0-13522-2507251505",
+            "origin": {
+              "id": "MIA",
+              "entityId": "95673821",
+              "name": "Miami International",
+              "displayCode": "MIA",
+              "city": "Miami",
+              "country": "United States",
+              "isHighlighted": false
+            },
+            "destination": {
+              "id": "LGA",
+              "entityId": "95565057",
+              "name": "New York LaGuardia",
+              "displayCode": "LGA",
+              "city": "New York",
+              "country": "United States",
+              "isHighlighted": true
+            },
+            "durationInMinutes": 181,
+            "stopCount": 0,
+            "isSmallestStops": false,
+            "departure": "2025-07-25T12:04:00",
+            "arrival": "2025-07-25T15:05:00",
+            "timeDeltaInDays": 0,
+            "carriers": {
+              "marketing": [
+                {
+                  "id": -32573,
+                  "alternateId": "AA",
+                  "logoUrl": "https://logos.skyscnr.com/images/airlines/favicon/AA.png",
+                  "name": "American Airlines"
+                }
+              ],
+              "operationType": "fully_operated"
+            },
+            "segments": [
+              {
+                "id": "14074-13522-2507251204-2507251505--32573",
+                "origin": {
+                  "flightPlaceId": "MIA",
+                  "displayCode": "MIA",
+                  "parent": {
+                    "flightPlaceId": "MIAA",
+                    "displayCode": "MIA",
+                    "name": "Miami",
+                    "type": "City"
+                  },
+                  "name": "Miami International",
+                  "type": "Airport",
+                  "country": "United States"
+                },
+                "destination": {
+                  "flightPlaceId": "LGA",
+                  "displayCode": "LGA",
+                  "parent": {
+                    "flightPlaceId": "NYCA",
+                    "displayCode": "NYC",
+                    "name": "New York",
+                    "type": "City"
+                  },
+                  "name": "New York LaGuardia",
+                  "type": "Airport",
+                  "country": "United States"
+                },
+                "departure": "2025-07-25T12:04:00",
+                "arrival": "2025-07-25T15:05:00",
+                "durationInMinutes": 181,
+                "flightNumber": "3022",
+                "marketingCarrier": {
+                  "id": -32573,
+                  "name": "American Airlines",
+                  "alternateId": "AA",
+                  "allianceId": -32000,
+                  "displayCode": "AA"
+                },
+                "operatingCarrier": {
+                  "id": -32573,
+                  "name": "American Airlines",
+                  "alternateId": "AA",
+                  "allianceId": -32000,
+                  "displayCode": "AA"
+                },
+                "transportMode": "TRANSPORT_MODE_FLIGHT"
+              }
+            ]
+          },
+          {
+            "id": "11442-2507301236--32573-0-14074-2507301546",
+            "origin": {
+              "id": "EWR",
+              "entityId": "95565059",
+              "name": "New York Newark",
+              "displayCode": "EWR",
+              "city": "New York",
+              "country": "United States",
+              "isHighlighted": true
+            },
+            "destination": {
+              "id": "MIA",
+              "entityId": "95673821",
+              "name": "Miami International",
+              "displayCode": "MIA",
+              "city": "Miami",
+              "country": "United States",
+              "isHighlighted": false
+            },
+            "durationInMinutes": 190,
+            "stopCount": 0,
+            "isSmallestStops": false,
+            "departure": "2025-07-30T12:36:00",
+            "arrival": "2025-07-30T15:46:00",
+            "timeDeltaInDays": 0,
+            "carriers": {
+              "marketing": [
+                {
+                  "id": -32573,
+                  "alternateId": "AA",
+                  "logoUrl": "https://logos.skyscnr.com/images/airlines/favicon/AA.png",
+                  "name": "American Airlines"
+                }
+              ],
+              "operationType": "fully_operated"
+            },
+            "segments": [
+              {
+                "id": "11442-14074-2507301236-2507301546--32573",
+                "origin": {
+                  "flightPlaceId": "EWR",
+                  "displayCode": "EWR",
+                  "parent": {
+                    "flightPlaceId": "NYCA",
+                    "displayCode": "NYC",
+                    "name": "New York",
+                    "type": "City"
+                  },
+                  "name": "New York Newark",
+                  "type": "Airport",
+                  "country": "United States"
+                },
+                "destination": {
+                  "flightPlaceId": "MIA",
+                  "displayCode": "MIA",
+                  "parent": {
+                    "flightPlaceId": "MIAA",
+                    "displayCode": "MIA",
+                    "name": "Miami",
+                    "type": "City"
+                  },
+                  "name": "Miami International",
+                  "type": "Airport",
+                  "country": "United States"
+                },
+                "departure": "2025-07-30T12:36:00",
+                "arrival": "2025-07-30T15:46:00",
+                "durationInMinutes": 190,
+                "flightNumber": "1801",
+                "marketingCarrier": {
+                  "id": -32573,
+                  "name": "American Airlines",
+                  "alternateId": "AA",
+                  "allianceId": -32000,
+                  "displayCode": "AA"
+                },
+                "operatingCarrier": {
+                  "id": -32573,
+                  "name": "American Airlines",
+                  "alternateId": "AA",
+                  "allianceId": -32000,
+                  "displayCode": "AA"
+                },
+                "transportMode": "TRANSPORT_MODE_FLIGHT"
+              }
+            ]
+          }
+        ],
+        "isSelfTransfer": false,
+        "isProtectedSelfTransfer": false,
+        "farePolicy": {
+          "isChangeAllowed": false,
+          "isPartiallyChangeable": false,
+          "isCancellationAllowed": false,
+          "isPartiallyRefundable": false
+        },
+        "eco": {
+          "ecoContenderDelta": 18.248606
+        },
+        "fareAttributes": {},
+        "isMashUp": false,
+        "hasFlexibleOptions": false,
+        "score": 0.916491
+      },
+      {
+        "id": "14074-2507250705--32573-0-13522-2507250959|13522-2507301659--32573-0-14074-2507302014",
+        "price": {
+          "raw": 867.92,
+          "formatted": "$868",
+          "pricingOptionId": "hyjJvztWq3dk"
+        },
+        "legs": [
+          {
+            "id": "14074-2507250705--32573-0-13522-2507250959",
+            "origin": {
+              "id": "MIA",
+              "entityId": "95673821",
+              "name": "Miami International",
+              "displayCode": "MIA",
+              "city": "Miami",
+              "country": "United States",
+              "isHighlighted": false
+            },
+            "destination": {
+              "id": "LGA",
+              "entityId": "95565057",
+              "name": "New York LaGuardia",
+              "displayCode": "LGA",
+              "city": "New York",
+              "country": "United States",
+              "isHighlighted": false
+            },
+            "durationInMinutes": 174,
+            "stopCount": 0,
+            "isSmallestStops": false,
+            "departure": "2025-07-25T07:05:00",
+            "arrival": "2025-07-25T09:59:00",
+            "timeDeltaInDays": 0,
+            "carriers": {
+              "marketing": [
+                {
+                  "id": -32573,
+                  "alternateId": "AA",
+                  "logoUrl": "https://logos.skyscnr.com/images/airlines/favicon/AA.png",
+                  "name": "American Airlines"
+                }
+              ],
+              "operationType": "fully_operated"
+            },
+            "segments": [
+              {
+                "id": "14074-13522-2507250705-2507250959--32573",
+                "origin": {
+                  "flightPlaceId": "MIA",
+                  "displayCode": "MIA",
+                  "parent": {
+                    "flightPlaceId": "MIAA",
+                    "displayCode": "MIA",
+                    "name": "Miami",
+                    "type": "City"
+                  },
+                  "name": "Miami International",
+                  "type": "Airport",
+                  "country": "United States"
+                },
+                "destination": {
+                  "flightPlaceId": "LGA",
+                  "displayCode": "LGA",
+                  "parent": {
+                    "flightPlaceId": "NYCA",
+                    "displayCode": "NYC",
+                    "name": "New York",
+                    "type": "City"
+                  },
+                  "name": "New York LaGuardia",
+                  "type": "Airport",
+                  "country": "United States"
+                },
+                "departure": "2025-07-25T07:05:00",
+                "arrival": "2025-07-25T09:59:00",
+                "durationInMinutes": 174,
+                "flightNumber": "3205",
+                "marketingCarrier": {
+                  "id": -32573,
+                  "name": "American Airlines",
+                  "alternateId": "AA",
+                  "allianceId": -32000,
+                  "displayCode": "AA"
+                },
+                "operatingCarrier": {
+                  "id": -32573,
+                  "name": "American Airlines",
+                  "alternateId": "AA",
+                  "allianceId": -32000,
+                  "displayCode": "AA"
+                },
+                "transportMode": "TRANSPORT_MODE_FLIGHT"
+              }
+            ]
+          },
+          {
+            "id": "13522-2507301659--32573-0-14074-2507302014",
+            "origin": {
+              "id": "LGA",
+              "entityId": "95565057",
+              "name": "New York LaGuardia",
+              "displayCode": "LGA",
+              "city": "New York",
+              "country": "United States",
+              "isHighlighted": false
+            },
+            "destination": {
+              "id": "MIA",
+              "entityId": "95673821",
+              "name": "Miami International",
+              "displayCode": "MIA",
+              "city": "Miami",
+              "country": "United States",
+              "isHighlighted": false
+            },
+            "durationInMinutes": 195,
+            "stopCount": 0,
+            "isSmallestStops": false,
+            "departure": "2025-07-30T16:59:00",
+            "arrival": "2025-07-30T20:14:00",
+            "timeDeltaInDays": 0,
+            "carriers": {
+              "marketing": [
+                {
+                  "id": -32573,
+                  "alternateId": "AA",
+                  "logoUrl": "https://logos.skyscnr.com/images/airlines/favicon/AA.png",
+                  "name": "American Airlines"
+                }
+              ],
+              "operationType": "fully_operated"
+            },
+            "segments": [
+              {
+                "id": "13522-14074-2507301659-2507302014--32573",
+                "origin": {
+                  "flightPlaceId": "LGA",
+                  "displayCode": "LGA",
+                  "parent": {
+                    "flightPlaceId": "NYCA",
+                    "displayCode": "NYC",
+                    "name": "New York",
+                    "type": "City"
+                  },
+                  "name": "New York LaGuardia",
+                  "type": "Airport",
+                  "country": "United States"
+                },
+                "destination": {
+                  "flightPlaceId": "MIA",
+                  "displayCode": "MIA",
+                  "parent": {
+                    "flightPlaceId": "MIAA",
+                    "displayCode": "MIA",
+                    "name": "Miami",
+                    "type": "City"
+                  },
+                  "name": "Miami International",
+                  "type": "Airport",
+                  "country": "United States"
+                },
+                "departure": "2025-07-30T16:59:00",
+                "arrival": "2025-07-30T20:14:00",
+                "durationInMinutes": 195,
+                "flightNumber": "1751",
+                "marketingCarrier": {
+                  "id": -32573,
+                  "name": "American Airlines",
+                  "alternateId": "AA",
+                  "allianceId": -32000,
+                  "displayCode": "AA"
+                },
+                "operatingCarrier": {
+                  "id": -32573,
+                  "name": "American Airlines",
+                  "alternateId": "AA",
+                  "allianceId": -32000,
+                  "displayCode": "AA"
+                },
+                "transportMode": "TRANSPORT_MODE_FLIGHT"
+              }
+            ]
+          }
+        ],
+        "isSelfTransfer": false,
+        "isProtectedSelfTransfer": false,
+        "farePolicy": {
+          "isChangeAllowed": false,
+          "isPartiallyChangeable": false,
+          "isCancellationAllowed": false,
+          "isPartiallyRefundable": false
+        },
+        "eco": {
+          "ecoContenderDelta": 19.616943
+        },
+        "fareAttributes": {},
+        "isMashUp": false,
+        "hasFlexibleOptions": false,
+        "score": 0.857429
+      },
+      {
+        "id": "14074-2507250705--32573-0-13522-2507250959|13522-2507301301--32573-0-14074-2507301616",
+        "price": {
+          "raw": 867.92,
+          "formatted": "$868",
+          "pricingOptionId": "ky-2kR4K_0XY"
+        },
+        "legs": [
+          {
+            "id": "14074-2507250705--32573-0-13522-2507250959",
+            "origin": {
+              "id": "MIA",
+              "entityId": "95673821",
+              "name": "Miami International",
+              "displayCode": "MIA",
+              "city": "Miami",
+              "country": "United States",
+              "isHighlighted": false
+            },
+            "destination": {
+              "id": "LGA",
+              "entityId": "95565057",
+              "name": "New York LaGuardia",
+              "displayCode": "LGA",
+              "city": "New York",
+              "country": "United States",
+              "isHighlighted": false
+            },
+            "durationInMinutes": 174,
+            "stopCount": 0,
+            "isSmallestStops": false,
+            "departure": "2025-07-25T07:05:00",
+            "arrival": "2025-07-25T09:59:00",
+            "timeDeltaInDays": 0,
+            "carriers": {
+              "marketing": [
+                {
+                  "id": -32573,
+                  "alternateId": "AA",
+                  "logoUrl": "https://logos.skyscnr.com/images/airlines/favicon/AA.png",
+                  "name": "American Airlines"
+                }
+              ],
+              "operationType": "fully_operated"
+            },
+            "segments": [
+              {
+                "id": "14074-13522-2507250705-2507250959--32573",
+                "origin": {
+                  "flightPlaceId": "MIA",
+                  "displayCode": "MIA",
+                  "parent": {
+                    "flightPlaceId": "MIAA",
+                    "displayCode": "MIA",
+                    "name": "Miami",
+                    "type": "City"
+                  },
+                  "name": "Miami International",
+                  "type": "Airport",
+                  "country": "United States"
+                },
+                "destination": {
+                  "flightPlaceId": "LGA",
+                  "displayCode": "LGA",
+                  "parent": {
+                    "flightPlaceId": "NYCA",
+                    "displayCode": "NYC",
+                    "name": "New York",
+                    "type": "City"
+                  },
+                  "name": "New York LaGuardia",
+                  "type": "Airport",
+                  "country": "United States"
+                },
+                "departure": "2025-07-25T07:05:00",
+                "arrival": "2025-07-25T09:59:00",
+                "durationInMinutes": 174,
+                "flightNumber": "3205",
+                "marketingCarrier": {
+                  "id": -32573,
+                  "name": "American Airlines",
+                  "alternateId": "AA",
+                  "allianceId": -32000,
+                  "displayCode": "AA"
+                },
+                "operatingCarrier": {
+                  "id": -32573,
+                  "name": "American Airlines",
+                  "alternateId": "AA",
+                  "allianceId": -32000,
+                  "displayCode": "AA"
+                },
+                "transportMode": "TRANSPORT_MODE_FLIGHT"
+              }
+            ]
+          },
+          {
+            "id": "13522-2507301301--32573-0-14074-2507301616",
+            "origin": {
+              "id": "LGA",
+              "entityId": "95565057",
+              "name": "New York LaGuardia",
+              "displayCode": "LGA",
+              "city": "New York",
+              "country": "United States",
+              "isHighlighted": false
+            },
+            "destination": {
+              "id": "MIA",
+              "entityId": "95673821",
+              "name": "Miami International",
+              "displayCode": "MIA",
+              "city": "Miami",
+              "country": "United States",
+              "isHighlighted": false
+            },
+            "durationInMinutes": 195,
+            "stopCount": 0,
+            "isSmallestStops": false,
+            "departure": "2025-07-30T13:01:00",
+            "arrival": "2025-07-30T16:16:00",
+            "timeDeltaInDays": 0,
+            "carriers": {
+              "marketing": [
+                {
+                  "id": -32573,
+                  "alternateId": "AA",
+                  "logoUrl": "https://logos.skyscnr.com/images/airlines/favicon/AA.png",
+                  "name": "American Airlines"
+                }
+              ],
+              "operationType": "fully_operated"
+            },
+            "segments": [
+              {
+                "id": "13522-14074-2507301301-2507301616--32573",
+                "origin": {
+                  "flightPlaceId": "LGA",
+                  "displayCode": "LGA",
+                  "parent": {
+                    "flightPlaceId": "NYCA",
+                    "displayCode": "NYC",
+                    "name": "New York",
+                    "type": "City"
+                  },
+                  "name": "New York LaGuardia",
+                  "type": "Airport",
+                  "country": "United States"
+                },
+                "destination": {
+                  "flightPlaceId": "MIA",
+                  "displayCode": "MIA",
+                  "parent": {
+                    "flightPlaceId": "MIAA",
+                    "displayCode": "MIA",
+                    "name": "Miami",
+                    "type": "City"
+                  },
+                  "name": "Miami International",
+                  "type": "Airport",
+                  "country": "United States"
+                },
+                "departure": "2025-07-30T13:01:00",
+                "arrival": "2025-07-30T16:16:00",
+                "durationInMinutes": 195,
+                "flightNumber": "605",
+                "marketingCarrier": {
+                  "id": -32573,
+                  "name": "American Airlines",
+                  "alternateId": "AA",
+                  "allianceId": -32000,
+                  "displayCode": "AA"
+                },
+                "operatingCarrier": {
+                  "id": -32573,
+                  "name": "American Airlines",
+                  "alternateId": "AA",
+                  "allianceId": -32000,
+                  "displayCode": "AA"
+                },
+                "transportMode": "TRANSPORT_MODE_FLIGHT"
+              }
+            ]
+          }
+        ],
+        "isSelfTransfer": false,
+        "isProtectedSelfTransfer": false,
+        "farePolicy": {
+          "isChangeAllowed": false,
+          "isPartiallyChangeable": false,
+          "isCancellationAllowed": false,
+          "isPartiallyRefundable": false
+        },
+        "eco": {
+          "ecoContenderDelta": 19.616943
+        },
+        "fareAttributes": {},
+        "isMashUp": false,
+        "hasFlexibleOptions": false,
+        "score": 0.840439
+      },
+      {
+        "id": "14074-2507251423--31825-0-13522-2507251730|11442-2507300615--31825-0-14074-2507300915",
+        "price": {
+          "raw": 680.25,
+          "formatted": "$681",
+          "pricingOptionId": "IY2PyY99wzqf"
+        },
+        "legs": [
+          {
+            "id": "14074-2507251423--31825-0-13522-2507251730",
+            "origin": {
+              "id": "MIA",
+              "entityId": "95673821",
+              "name": "Miami International",
+              "displayCode": "MIA",
+              "city": "Miami",
+              "country": "United States",
+              "isHighlighted": false
+            },
+            "destination": {
+              "id": "LGA",
+              "entityId": "95565057",
+              "name": "New York LaGuardia",
+              "displayCode": "LGA",
+              "city": "New York",
+              "country": "United States",
+              "isHighlighted": true
+            },
+            "durationInMinutes": 187,
+            "stopCount": 0,
+            "isSmallestStops": false,
+            "departure": "2025-07-25T14:23:00",
+            "arrival": "2025-07-25T17:30:00",
+            "timeDeltaInDays": 0,
+            "carriers": {
+              "marketing": [
+                {
+                  "id": -31825,
+                  "alternateId": "NK",
+                  "logoUrl": "https://logos.skyscnr.com/images/airlines/favicon/NK.png",
+                  "name": "Spirit Airlines"
+                }
+              ],
+              "operationType": "fully_operated"
+            },
+            "segments": [
+              {
+                "id": "14074-13522-2507251423-2507251730--31825",
+                "origin": {
+                  "flightPlaceId": "MIA",
+                  "displayCode": "MIA",
+                  "parent": {
+                    "flightPlaceId": "MIAA",
+                    "displayCode": "MIA",
+                    "name": "Miami",
+                    "type": "City"
+                  },
+                  "name": "Miami International",
+                  "type": "Airport",
+                  "country": "United States"
+                },
+                "destination": {
+                  "flightPlaceId": "LGA",
+                  "displayCode": "LGA",
+                  "parent": {
+                    "flightPlaceId": "NYCA",
+                    "displayCode": "NYC",
+                    "name": "New York",
+                    "type": "City"
+                  },
+                  "name": "New York LaGuardia",
+                  "type": "Airport",
+                  "country": "United States"
+                },
+                "departure": "2025-07-25T14:23:00",
+                "arrival": "2025-07-25T17:30:00",
+                "durationInMinutes": 187,
+                "flightNumber": "1178",
+                "marketingCarrier": {
+                  "id": -31825,
+                  "name": "Spirit Airlines",
+                  "alternateId": "NK",
+                  "allianceId": 0,
+                  "displayCode": "NK"
+                },
+                "operatingCarrier": {
+                  "id": -31825,
+                  "name": "Spirit Airlines",
+                  "alternateId": "NK",
+                  "allianceId": 0,
+                  "displayCode": "NK"
+                },
+                "transportMode": "TRANSPORT_MODE_FLIGHT"
+              }
+            ]
+          },
+          {
+            "id": "11442-2507300615--31825-0-14074-2507300915",
+            "origin": {
+              "id": "EWR",
+              "entityId": "95565059",
+              "name": "New York Newark",
+              "displayCode": "EWR",
+              "city": "New York",
+              "country": "United States",
+              "isHighlighted": true
+            },
+            "destination": {
+              "id": "MIA",
+              "entityId": "95673821",
+              "name": "Miami International",
+              "displayCode": "MIA",
+              "city": "Miami",
+              "country": "United States",
+              "isHighlighted": false
+            },
+            "durationInMinutes": 180,
+            "stopCount": 0,
+            "isSmallestStops": false,
+            "departure": "2025-07-30T06:15:00",
+            "arrival": "2025-07-30T09:15:00",
+            "timeDeltaInDays": 0,
+            "carriers": {
+              "marketing": [
+                {
+                  "id": -31825,
+                  "alternateId": "NK",
+                  "logoUrl": "https://logos.skyscnr.com/images/airlines/favicon/NK.png",
+                  "name": "Spirit Airlines"
+                }
+              ],
+              "operationType": "fully_operated"
+            },
+            "segments": [
+              {
+                "id": "11442-14074-2507300615-2507300915--31825",
+                "origin": {
+                  "flightPlaceId": "EWR",
+                  "displayCode": "EWR",
+                  "parent": {
+                    "flightPlaceId": "NYCA",
+                    "displayCode": "NYC",
+                    "name": "New York",
+                    "type": "City"
+                  },
+                  "name": "New York Newark",
+                  "type": "Airport",
+                  "country": "United States"
+                },
+                "destination": {
+                  "flightPlaceId": "MIA",
+                  "displayCode": "MIA",
+                  "parent": {
+                    "flightPlaceId": "MIAA",
+                    "displayCode": "MIA",
+                    "name": "Miami",
+                    "type": "City"
+                  },
+                  "name": "Miami International",
+                  "type": "Airport",
+                  "country": "United States"
+                },
+                "departure": "2025-07-30T06:15:00",
+                "arrival": "2025-07-30T09:15:00",
+                "durationInMinutes": 180,
+                "flightNumber": "1208",
+                "marketingCarrier": {
+                  "id": -31825,
+                  "name": "Spirit Airlines",
+                  "alternateId": "NK",
+                  "allianceId": 0,
+                  "displayCode": "NK"
+                },
+                "operatingCarrier": {
+                  "id": -31825,
+                  "name": "Spirit Airlines",
+                  "alternateId": "NK",
+                  "allianceId": 0,
+                  "displayCode": "NK"
+                },
+                "transportMode": "TRANSPORT_MODE_FLIGHT"
+              }
+            ]
+          }
+        ],
+        "isSelfTransfer": false,
+        "isProtectedSelfTransfer": false,
+        "farePolicy": {
+          "isChangeAllowed": false,
+          "isPartiallyChangeable": false,
+          "isCancellationAllowed": false,
+          "isPartiallyRefundable": false
+        },
+        "eco": {
+          "ecoContenderDelta": 17.571825
+        },
+        "fareAttributes": {},
+        "isMashUp": false,
+        "hasFlexibleOptions": false,
+        "score": 0.838597
+      },
+      {
+        "id": "14074-2507250705--32573-0-13522-2507250959|11442-2507301236--32573-0-14074-2507301546",
+        "price": {
+          "raw": 867.92,
+          "formatted": "$868",
+          "pricingOptionId": "82ngg4xtt9DP"
+        },
+        "legs": [
+          {
+            "id": "14074-2507250705--32573-0-13522-2507250959",
+            "origin": {
+              "id": "MIA",
+              "entityId": "95673821",
+              "name": "Miami International",
+              "displayCode": "MIA",
+              "city": "Miami",
+              "country": "United States",
+              "isHighlighted": false
+            },
+            "destination": {
+              "id": "LGA",
+              "entityId": "95565057",
+              "name": "New York LaGuardia",
+              "displayCode": "LGA",
+              "city": "New York",
+              "country": "United States",
+              "isHighlighted": true
+            },
+            "durationInMinutes": 174,
+            "stopCount": 0,
+            "isSmallestStops": false,
+            "departure": "2025-07-25T07:05:00",
+            "arrival": "2025-07-25T09:59:00",
+            "timeDeltaInDays": 0,
+            "carriers": {
+              "marketing": [
+                {
+                  "id": -32573,
+                  "alternateId": "AA",
+                  "logoUrl": "https://logos.skyscnr.com/images/airlines/favicon/AA.png",
+                  "name": "American Airlines"
+                }
+              ],
+              "operationType": "fully_operated"
+            },
+            "segments": [
+              {
+                "id": "14074-13522-2507250705-2507250959--32573",
+                "origin": {
+                  "flightPlaceId": "MIA",
+                  "displayCode": "MIA",
+                  "parent": {
+                    "flightPlaceId": "MIAA",
+                    "displayCode": "MIA",
+                    "name": "Miami",
+                    "type": "City"
+                  },
+                  "name": "Miami International",
+                  "type": "Airport",
+                  "country": "United States"
+                },
+                "destination": {
+                  "flightPlaceId": "LGA",
+                  "displayCode": "LGA",
+                  "parent": {
+                    "flightPlaceId": "NYCA",
+                    "displayCode": "NYC",
+                    "name": "New York",
+                    "type": "City"
+                  },
+                  "name": "New York LaGuardia",
+                  "type": "Airport",
+                  "country": "United States"
+                },
+                "departure": "2025-07-25T07:05:00",
+                "arrival": "2025-07-25T09:59:00",
+                "durationInMinutes": 174,
+                "flightNumber": "3205",
+                "marketingCarrier": {
+                  "id": -32573,
+                  "name": "American Airlines",
+                  "alternateId": "AA",
+                  "allianceId": -32000,
+                  "displayCode": "AA"
+                },
+                "operatingCarrier": {
+                  "id": -32573,
+                  "name": "American Airlines",
+                  "alternateId": "AA",
+                  "allianceId": -32000,
+                  "displayCode": "AA"
+                },
+                "transportMode": "TRANSPORT_MODE_FLIGHT"
+              }
+            ]
+          },
+          {
+            "id": "11442-2507301236--32573-0-14074-2507301546",
+            "origin": {
+              "id": "EWR",
+              "entityId": "95565059",
+              "name": "New York Newark",
+              "displayCode": "EWR",
+              "city": "New York",
+              "country": "United States",
+              "isHighlighted": true
+            },
+            "destination": {
+              "id": "MIA",
+              "entityId": "95673821",
+              "name": "Miami International",
+              "displayCode": "MIA",
+              "city": "Miami",
+              "country": "United States",
+              "isHighlighted": false
+            },
+            "durationInMinutes": 190,
+            "stopCount": 0,
+            "isSmallestStops": false,
+            "departure": "2025-07-30T12:36:00",
+            "arrival": "2025-07-30T15:46:00",
+            "timeDeltaInDays": 0,
+            "carriers": {
+              "marketing": [
+                {
+                  "id": -32573,
+                  "alternateId": "AA",
+                  "logoUrl": "https://logos.skyscnr.com/images/airlines/favicon/AA.png",
+                  "name": "American Airlines"
+                }
+              ],
+              "operationType": "fully_operated"
+            },
+            "segments": [
+              {
+                "id": "11442-14074-2507301236-2507301546--32573",
+                "origin": {
+                  "flightPlaceId": "EWR",
+                  "displayCode": "EWR",
+                  "parent": {
+                    "flightPlaceId": "NYCA",
+                    "displayCode": "NYC",
+                    "name": "New York",
+                    "type": "City"
+                  },
+                  "name": "New York Newark",
+                  "type": "Airport",
+                  "country": "United States"
+                },
+                "destination": {
+                  "flightPlaceId": "MIA",
+                  "displayCode": "MIA",
+                  "parent": {
+                    "flightPlaceId": "MIAA",
+                    "displayCode": "MIA",
+                    "name": "Miami",
+                    "type": "City"
+                  },
+                  "name": "Miami International",
+                  "type": "Airport",
+                  "country": "United States"
+                },
+                "departure": "2025-07-30T12:36:00",
+                "arrival": "2025-07-30T15:46:00",
+                "durationInMinutes": 190,
+                "flightNumber": "1801",
+                "marketingCarrier": {
+                  "id": -32573,
+                  "name": "American Airlines",
+                  "alternateId": "AA",
+                  "allianceId": -32000,
+                  "displayCode": "AA"
+                },
+                "operatingCarrier": {
+                  "id": -32573,
+                  "name": "American Airlines",
+                  "alternateId": "AA",
+                  "allianceId": -32000,
+                  "displayCode": "AA"
+                },
+                "transportMode": "TRANSPORT_MODE_FLIGHT"
+              }
+            ]
+          }
+        ],
+        "isSelfTransfer": false,
+        "isProtectedSelfTransfer": false,
+        "farePolicy": {
+          "isChangeAllowed": false,
+          "isPartiallyChangeable": false,
+          "isCancellationAllowed": false,
+          "isPartiallyRefundable": false
+        },
+        "eco": {
+          "ecoContenderDelta": 18.248606
+        },
+        "fareAttributes": {},
+        "isMashUp": false,
+        "hasFlexibleOptions": false,
+        "score": 0.835333
+      },
+      {
+        "id": "14074-2507250705--32573-0-13522-2507250959|12712-2507301100--32573-0-14074-2507301410",
+        "price": {
+          "raw": 867.92,
+          "formatted": "$868",
+          "pricingOptionId": "S4Qbv2q4a7oR"
+        },
+        "legs": [
+          {
+            "id": "14074-2507250705--32573-0-13522-2507250959",
+            "origin": {
+              "id": "MIA",
+              "entityId": "95673821",
+              "name": "Miami International",
+              "displayCode": "MIA",
+              "city": "Miami",
+              "country": "United States",
+              "isHighlighted": false
+            },
+            "destination": {
+              "id": "LGA",
+              "entityId": "95565057",
+              "name": "New York LaGuardia",
+              "displayCode": "LGA",
+              "city": "New York",
+              "country": "United States",
+              "isHighlighted": true
+            },
+            "durationInMinutes": 174,
+            "stopCount": 0,
+            "isSmallestStops": false,
+            "departure": "2025-07-25T07:05:00",
+            "arrival": "2025-07-25T09:59:00",
+            "timeDeltaInDays": 0,
+            "carriers": {
+              "marketing": [
+                {
+                  "id": -32573,
+                  "alternateId": "AA",
+                  "logoUrl": "https://logos.skyscnr.com/images/airlines/favicon/AA.png",
+                  "name": "American Airlines"
+                }
+              ],
+              "operationType": "fully_operated"
+            },
+            "segments": [
+              {
+                "id": "14074-13522-2507250705-2507250959--32573",
+                "origin": {
+                  "flightPlaceId": "MIA",
+                  "displayCode": "MIA",
+                  "parent": {
+                    "flightPlaceId": "MIAA",
+                    "displayCode": "MIA",
+                    "name": "Miami",
+                    "type": "City"
+                  },
+                  "name": "Miami International",
+                  "type": "Airport",
+                  "country": "United States"
+                },
+                "destination": {
+                  "flightPlaceId": "LGA",
+                  "displayCode": "LGA",
+                  "parent": {
+                    "flightPlaceId": "NYCA",
+                    "displayCode": "NYC",
+                    "name": "New York",
+                    "type": "City"
+                  },
+                  "name": "New York LaGuardia",
+                  "type": "Airport",
+                  "country": "United States"
+                },
+                "departure": "2025-07-25T07:05:00",
+                "arrival": "2025-07-25T09:59:00",
+                "durationInMinutes": 174,
+                "flightNumber": "3205",
+                "marketingCarrier": {
+                  "id": -32573,
+                  "name": "American Airlines",
+                  "alternateId": "AA",
+                  "allianceId": -32000,
+                  "displayCode": "AA"
+                },
+                "operatingCarrier": {
+                  "id": -32573,
+                  "name": "American Airlines",
+                  "alternateId": "AA",
+                  "allianceId": -32000,
+                  "displayCode": "AA"
+                },
+                "transportMode": "TRANSPORT_MODE_FLIGHT"
+              }
+            ]
+          },
+          {
+            "id": "12712-2507301100--32573-0-14074-2507301410",
+            "origin": {
+              "id": "JFK",
+              "entityId": "95565058",
+              "name": "New York John F. Kennedy",
+              "displayCode": "JFK",
+              "city": "New York",
+              "country": "United States",
+              "isHighlighted": true
+            },
+            "destination": {
+              "id": "MIA",
+              "entityId": "95673821",
+              "name": "Miami International",
+              "displayCode": "MIA",
+              "city": "Miami",
+              "country": "United States",
+              "isHighlighted": false
+            },
+            "durationInMinutes": 190,
+            "stopCount": 0,
+            "isSmallestStops": false,
+            "departure": "2025-07-30T11:00:00",
+            "arrival": "2025-07-30T14:10:00",
+            "timeDeltaInDays": 0,
+            "carriers": {
+              "marketing": [
+                {
+                  "id": -32573,
+                  "alternateId": "AA",
+                  "logoUrl": "https://logos.skyscnr.com/images/airlines/favicon/AA.png",
+                  "name": "American Airlines"
+                }
+              ],
+              "operationType": "fully_operated"
+            },
+            "segments": [
+              {
+                "id": "12712-14074-2507301100-2507301410--32573",
+                "origin": {
+                  "flightPlaceId": "JFK",
+                  "displayCode": "JFK",
+                  "parent": {
+                    "flightPlaceId": "NYCA",
+                    "displayCode": "NYC",
+                    "name": "New York",
+                    "type": "City"
+                  },
+                  "name": "New York John F. Kennedy",
+                  "type": "Airport",
+                  "country": "United States"
+                },
+                "destination": {
+                  "flightPlaceId": "MIA",
+                  "displayCode": "MIA",
+                  "parent": {
+                    "flightPlaceId": "MIAA",
+                    "displayCode": "MIA",
+                    "name": "Miami",
+                    "type": "City"
+                  },
+                  "name": "Miami International",
+                  "type": "Airport",
+                  "country": "United States"
+                },
+                "departure": "2025-07-30T11:00:00",
+                "arrival": "2025-07-30T14:10:00",
+                "durationInMinutes": 190,
+                "flightNumber": "595",
+                "marketingCarrier": {
+                  "id": -32573,
+                  "name": "American Airlines",
+                  "alternateId": "AA",
+                  "allianceId": -32000,
+                  "displayCode": "AA"
+                },
+                "operatingCarrier": {
+                  "id": -32573,
+                  "name": "American Airlines",
+                  "alternateId": "AA",
+                  "allianceId": -32000,
+                  "displayCode": "AA"
+                },
+                "transportMode": "TRANSPORT_MODE_FLIGHT"
+              }
+            ]
+          }
+        ],
+        "isSelfTransfer": false,
+        "isProtectedSelfTransfer": false,
+        "farePolicy": {
+          "isChangeAllowed": false,
+          "isPartiallyChangeable": false,
+          "isCancellationAllowed": false,
+          "isPartiallyRefundable": false
+        },
+        "eco": {
+          "ecoContenderDelta": 9.588927
+        },
+        "fareAttributes": {},
+        "isMashUp": false,
+        "hasFlexibleOptions": false,
+        "score": 0.825891
+      }
+    ],
+    "messages": [],
+    "filterStats": {
+      "duration": {
+        "min": 179,
+        "max": 1895,
+        "multiCityMin": 353,
+        "multiCityMax": 3577
+      },
+      "total": 910,
+      "hasCityOpenJaw": true,
+      "multipleCarriers": {
+        "minPrice": "$640",
+        "rawMinPrice": null
+      },
+      "airports": [
+        {
+          "city": "Miami",
+          "airports": [
+            {
+              "id": "MIA",
+              "entityId": "95673821",
+              "name": "Miami International"
+            }
+          ]
+        },
+        {
+          "city": "New York",
+          "airports": [
+            {
+              "id": "JFK",
+              "entityId": "95565058",
+              "name": "New York John F. Kennedy"
+            },
+            {
+              "id": "LGA",
+              "entityId": "95565057",
+              "name": "New York LaGuardia"
+            },
+            {
+              "id": "EWR",
+              "entityId": "95565059",
+              "name": "New York Newark"
+            }
+          ]
+        }
+      ],
+      "carriers": [
+        {
+          "id": -32573,
+          "alternateId": "AA",
+          "logoUrl": "https://logos.skyscnr.com/images/airlines/favicon/AA.png",
+          "name": "American Airlines",
+          "minPrice": "$800",
+          "allianceId": -32000
+        },
+        {
+          "id": -32459,
+          "alternateId": "BW",
+          "logoUrl": "https://logos.skyscnr.com/images/airlines/favicon/BW.png",
+          "name": "Caribbean Airlines",
+          "allianceId": 0
+        },
+        {
+          "id": -32385,
+          "alternateId": "DL",
+          "logoUrl": "https://logos.skyscnr.com/images/airlines/favicon/DL.png",
+          "name": "Delta",
+          "minPrice": "$868",
+          "allianceId": -31998
+        },
+        {
+          "id": -32289,
+          "alternateId": "F9",
+          "logoUrl": "https://logos.skyscnr.com/images/airlines/favicon/F9.png",
+          "name": "Frontier Airlines",
+          "minPrice": "$672",
+          "allianceId": 0
+        },
+        {
+          "id": -32249,
+          "alternateId": "HA",
+          "logoUrl": "https://logos.skyscnr.com/images/airlines/favicon/HA.png",
+          "name": "Hawaiian Airlines",
+          "allianceId": 0
+        },
+        {
+          "id": -32171,
+          "alternateId": "B6",
+          "logoUrl": "https://logos.skyscnr.com/images/airlines/favicon/B6.png",
+          "name": "jetBlue",
+          "minPrice": "$1,769",
+          "allianceId": 0
+        },
+        {
+          "id": -31829,
+          "alternateId": "WN",
+          "logoUrl": "https://logos.skyscnr.com/images/airlines/favicon/WN.png",
+          "name": "Southwest Airlines",
+          "minPrice": "$907",
+          "allianceId": 0
+        },
+        {
+          "id": -31825,
+          "alternateId": "NK",
+          "logoUrl": "https://logos.skyscnr.com/images/airlines/favicon/NK.png",
+          "name": "Spirit Airlines",
+          "minPrice": "$680",
+          "allianceId": 0
+        },
+        {
+          "id": -31722,
+          "alternateId": "UA",
+          "logoUrl": "https://logos.skyscnr.com/images/airlines/favicon/UA.png",
+          "name": "United",
+          "minPrice": "$964",
+          "allianceId": -31999
+        }
+      ],
+      "stopPrices": {
+        "direct": {
+          "isPresent": true,
+          "formattedPrice": "$680",
+          "rawPrice": 680
+        },
+        "one": {
+          "isPresent": true,
+          "formattedPrice": "$640",
+          "rawPrice": 640
+        },
+        "twoOrMore": {
+          "isPresent": true,
+          "formattedPrice": "$918",
+          "rawPrice": 918
+        }
+      },
+      "alliances": [
+        {
+          "id": -32000,
+          "name": "OneWorld"
+        },
+        {
+          "id": -31999,
+          "name": "Star Alliance"
+        },
+        {
+          "id": -31998,
+          "name": "SkyTeam"
+        }
+      ]
+    },
+    "flightsSessionId": "60f7fded-02ef-4263-8bbf-3e128c779d5d",
+    "destinationImageUrl": "https://content.skyscnr.com/m/3719e8f4a5daf43d/original/Flights-Placeholder.jpg"
+  }
+}

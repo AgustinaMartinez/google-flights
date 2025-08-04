@@ -1,0 +1,106 @@
+{
+  "status": true,
+  "timestamp": 1753395769387,
+  "data": [
+    {
+      "skyId": "MIAA",
+      "entityId": "27536644",
+      "presentation": {
+        "title": "Miami",
+        "suggestionTitle": "Miami (Any)",
+        "subtitle": "United States"
+      },
+      "navigation": {
+        "entityId": "27536644",
+        "entityType": "CITY",
+        "localizedName": "Miami",
+        "relevantFlightParams": {
+          "skyId": "MIAA",
+          "entityId": "27536644",
+          "flightPlaceType": "CITY",
+          "localizedName": "Miami"
+        },
+        "relevantHotelParams": {
+          "entityId": "27536644",
+          "entityType": "CITY",
+          "localizedName": "Miami"
+        }
+      }
+    },
+    {
+      "skyId": "MIA",
+      "entityId": "95673821",
+      "presentation": {
+        "title": "Miami International",
+        "suggestionTitle": "Miami International (MIA)",
+        "subtitle": "United States"
+      },
+      "navigation": {
+        "entityId": "95673821",
+        "entityType": "AIRPORT",
+        "localizedName": "Miami International",
+        "relevantFlightParams": {
+          "skyId": "MIA",
+          "entityId": "95673821",
+          "flightPlaceType": "AIRPORT",
+          "localizedName": "Miami International"
+        },
+        "relevantHotelParams": {
+          "entityId": "27536644",
+          "entityType": "CITY",
+          "localizedName": "Miami"
+        }
+      }
+    },
+    {
+      "skyId": "OPF",
+      "entityId": "129054131",
+      "presentation": {
+        "title": "Miami Opa Locka",
+        "suggestionTitle": "Miami Opa Locka (OPF)",
+        "subtitle": "United States"
+      },
+      "navigation": {
+        "entityId": "129054131",
+        "entityType": "AIRPORT",
+        "localizedName": "Miami Opa Locka",
+        "relevantFlightParams": {
+          "skyId": "OPF",
+          "entityId": "129054131",
+          "flightPlaceType": "AIRPORT",
+          "localizedName": "Miami Opa Locka"
+        },
+        "relevantHotelParams": {
+          "entityId": "27536644",
+          "entityType": "CITY",
+          "localizedName": "Miami"
+        }
+      }
+    },
+    {
+      "skyId": "MMD",
+      "entityId": "129052871",
+      "presentation": {
+        "title": "Minami Daito",
+        "suggestionTitle": "Minami Daito (MMD)",
+        "subtitle": "Japan"
+      },
+      "navigation": {
+        "entityId": "129052871",
+        "entityType": "AIRPORT",
+        "localizedName": "Minami Daito",
+        "relevantFlightParams": {
+          "skyId": "MMD",
+          "entityId": "129052871",
+          "flightPlaceType": "AIRPORT",
+          "localizedName": "Minami Daito"
+        },
+        "relevantHotelParams": {
+          "entityId": "46018613",
+          "entityType": "CITY",
+          "localizedName": "Minami Daito"
+        }
+      }
+    }
+  ]
+}

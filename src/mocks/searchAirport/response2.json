@@ -1,0 +1,131 @@
+{
+  "status": true,
+  "timestamp": 1753395495153,
+  "data": [
+    {
+      "skyId": "BUEA",
+      "entityId": "27536465",
+      "presentation": {
+        "title": "Buenos Aires",
+        "suggestionTitle": "Buenos Aires (Any)",
+        "subtitle": "Argentina"
+      },
+      "navigation": {
+        "entityId": "27536465",
+        "entityType": "CITY",
+        "localizedName": "Buenos Aires",
+        "relevantFlightParams": {
+          "skyId": "BUEA",
+          "entityId": "27536465",
+          "flightPlaceType": "CITY",
+          "localizedName": "Buenos Aires"
+        },
+        "relevantHotelParams": {
+          "entityId": "27536465",
+          "entityType": "CITY",
+          "localizedName": "Buenos Aires"
+        }
+      }
+    },
+    {
+      "skyId": "EZE",
+      "entityId": "95673318",
+      "presentation": {
+        "title": "Buenos Aires Ministro Pistarini",
+        "suggestionTitle": "Buenos Aires Ministro Pistarini (EZE)",
+        "subtitle": "Argentina"
+      },
+      "navigation": {
+        "entityId": "95673318",
+        "entityType": "AIRPORT",
+        "localizedName": "Buenos Aires Ministro Pistarini",
+        "relevantFlightParams": {
+          "skyId": "EZE",
+          "entityId": "95673318",
+          "flightPlaceType": "AIRPORT",
+          "localizedName": "Buenos Aires Ministro Pistarini"
+        },
+        "relevantHotelParams": {
+          "entityId": "27536465",
+          "entityType": "CITY",
+          "localizedName": "Buenos Aires"
+        }
+      }
+    },
+    {
+      "skyId": "AEP",
+      "entityId": "128668190",
+      "presentation": {
+        "title": "Buenos Aires Jorge Newbery",
+        "suggestionTitle": "Buenos Aires Jorge Newbery (AEP)",
+        "subtitle": "Argentina"
+      },
+      "navigation": {
+        "entityId": "128668190",
+        "entityType": "AIRPORT",
+        "localizedName": "Buenos Aires Jorge Newbery",
+        "relevantFlightParams": {
+          "skyId": "AEP",
+          "entityId": "128668190",
+          "flightPlaceType": "AIRPORT",
+          "localizedName": "Buenos Aires Jorge Newbery"
+        },
+        "relevantHotelParams": {
+          "entityId": "27536465",
+          "entityType": "CITY",
+          "localizedName": "Buenos Aires"
+        }
+      }
+    },
+    {
+      "skyId": "MDQ",
+      "entityId": "95673708",
+      "presentation": {
+        "title": "Mar Del Plata",
+        "suggestionTitle": "Mar Del Plata (MDQ)",
+        "subtitle": "Argentina"
+      },
+      "navigation": {
+        "entityId": "95673708",
+        "entityType": "AIRPORT",
+        "localizedName": "Mar Del Plata",
+        "relevantFlightParams": {
+          "skyId": "MDQ",
+          "entityId": "95673708",
+          "flightPlaceType": "AIRPORT",
+          "localizedName": "Mar Del Plata"
+        },
+        "relevantHotelParams": {
+          "entityId": "27544890",
+          "entityType": "CITY",
+          "localizedName": "Mar Del Plata"
+        }
+      }
+    },
+    {
+      "skyId": "BHI",
+      "entityId": "128668280",
+      "presentation": {
+        "title": "Bahia Blanca",
+        "suggestionTitle": "Bahia Blanca (BHI)",
+        "subtitle": "Argentina"
+      },
+      "navigation": {
+        "entityId": "128668280",
+        "entityType": "AIRPORT",
+        "localizedName": "Bahia Blanca",
+        "relevantFlightParams": {
+          "skyId": "BHI",
+          "entityId": "128668280",
+          "flightPlaceType": "AIRPORT",
+          "localizedName": "Bahia Blanca"
+        },
+        "relevantHotelParams": {
+          "entityId": "27538775",
+          "entityType": "CITY",
+          "localizedName": "Bahia Blanca"
+        }
+      }
+    }
+  ]
+}
