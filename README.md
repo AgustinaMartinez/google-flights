@@ -7,19 +7,22 @@ Flights booking app built with Vite, React and TypeScript.
 ### ⚙️ Steps to run the project:
 
 1. Clone the project
-
 ```
 git clone [repository link]
 ```
 
 2. Run these commands:
-
 ```bash
 npm install
 npm run dev
 ```
 
 3. Create a `.env` file in the root of the project and paste there the content of `.env.template` file.
+
+4. To run tests, run this command:
+```bash
+npm run test
+```
 
 ### ✨ Voilà! You are ready to use the app! ✨
 
